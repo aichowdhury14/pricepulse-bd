@@ -59,7 +59,7 @@ def make_session() -> requests.Session:
     return s
 
 
-def fetch(url: str, session: requests.Session, retries: int = 3) -> requests.Response:
+def fetch(url: str, session: requests.Session, retries: int = 4) -> requests.Response:
     for attempt in range(retries):
         try:
             r = session.get(url, headers=HEADERS, timeout=60)
@@ -68,7 +68,7 @@ def fetch(url: str, session: requests.Session, retries: int = 3) -> requests.Res
         except requests.RequestException:
             if attempt == retries - 1:
                 raise
-            time.sleep(2 * (attempt + 1))
+            time.sleep(20 * (attempt + 1))  # tcb.gov.bd has short outages; back off
     raise RuntimeError("unreachable")
 
 
@@ -111,7 +111,9 @@ def save_manifest(entries: dict[str, dict]) -> None:
 def crawl(session: requests.Session, known: dict[str, dict], full: bool) -> int:
     added, page = 0, 1
     while True:
-        html = fetch(f"{LISTING_URL}?page={page}", session).text
+        # TCB sits behind several Varnish caches keyed by URL; one node served GitHub's
+        # runner a listing that was days old. A unique dummy parameter forces a fresh copy.
+        html = fetch(f"{LISTING_URL}?page={page}&_={int(time.time())}", session).text
         rows = parse_listing(html)
         if not rows:
             break
