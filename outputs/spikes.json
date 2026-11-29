@@ -2533,6 +2533,18 @@
    "price_peak": 195.0
   },
   {
+   "commodity_id": "green_chili",
+   "name_en": "Green chilli",
+   "start": "2026-07-23T00:00:00.000",
+   "end": "2026-08-04T00:00:00.000",
+   "peak_date": "2026-07-29T00:00:00.000",
+   "days_flagged": 13,
+   "change_14d_pct": 157.14,
+   "z_peak": 6.05,
+   "price_before": 110.0,
+   "price_peak": 360.0
+  },
+  {
    "commodity_id": "atta_loose",
    "name_en": "Atta, loose",
    "start": "2026-07-23T00:00:00.000",
@@ -2543,18 +2555,6 @@
    "z_peak": 5.56,
    "price_before": 42.5,
    "price_peak": 47.5
-  },
-  {
-   "commodity_id": "green_chili",
-   "name_en": "Green chilli",
-   "start": "2026-07-24T00:00:00.000",
-   "end": "2026-08-04T00:00:00.000",
-   "peak_date": "2026-07-29T00:00:00.000",
-   "days_flagged": 12,
-   "change_14d_pct": 157.14,
-   "z_peak": 6.05,
-   "price_before": 115.0,
-   "price_peak": 360.0
   },
   {
    "commodity_id": "cucumber",
@@ -2692,9 +2692,9 @@
    "commodity_id": "clove",
    "name_en": "Clove",
    "start": "2026-11-25T00:00:00.000",
-   "end": "2026-11-26T00:00:00.000",
+   "end": "2026-11-29T00:00:00.000",
    "peak_date": "2026-11-25T00:00:00.000",
-   "days_flagged": 2,
+   "days_flagged": 5,
    "change_14d_pct": 11.48,
    "z_peak": 5.43,
    "price_before": 1525.0,
@@ -2704,9 +2704,9 @@
    "commodity_id": "cinnamon",
    "name_en": "Cinnamon",
    "start": "2026-11-26T00:00:00.000",
-   "end": "2026-11-26T00:00:00.000",
+   "end": "2026-11-29T00:00:00.000",
    "peak_date": "2026-11-26T00:00:00.000",
-   "days_flagged": 1,
+   "days_flagged": 4,
    "change_14d_pct": 11.11,
    "z_peak": 5.27,
    "price_before": 540.0,
@@ -4234,7 +4234,7 @@
    "peak_date": "2026-08-12T00:00:00.000",
    "days_flagged": 8,
    "change_14d_pct": -58.33,
-   "z_peak": -4.94,
+   "z_peak": -5.6,
    "price_before": 360.0,
    "price_peak": 120.0
   },

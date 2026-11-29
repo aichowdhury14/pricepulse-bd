@@ -56,15 +56,15 @@
    0.045,
    0.006,
    -0.038,
-   0.096,
-   0.0,
+   0.095,
+   -0.0,
    0.054,
    0.111,
    -0.04,
    -0.071,
    0.053,
-   0.083,
-   0.06
+   0.084,
+   0.059
   ],
   [
    -0.057,
@@ -266,7 +266,7 @@
   ],
   [
    -0.097,
-   0.096,
+   0.095,
    0.003,
    0.071,
    0.085,
@@ -288,7 +288,7 @@
   ],
   [
    0.04,
-   0.0,
+   -0.0,
    -0.102,
    0.094,
    0.044,
@@ -306,7 +306,7 @@
    -0.015,
    0.058,
    0.052,
-   0.025
+   0.026
   ],
   [
    -0.031,
@@ -327,7 +327,7 @@
    0.168,
    -0.039,
    0.161,
-   0.176,
+   0.175,
    0.204
   ],
   [
@@ -420,7 +420,7 @@
   ],
   [
    -0.068,
-   0.083,
+   0.084,
    0.109,
    -0.008,
    0.016,
@@ -432,7 +432,7 @@
    -0.062,
    0.033,
    0.052,
-   0.176,
+   0.175,
    0.073,
    -0.019,
    0.056,
@@ -442,7 +442,7 @@
   ],
   [
    -0.077,
-   0.06,
+   0.059,
    0.028,
    0.025,
    0.05,
@@ -453,7 +453,7 @@
    -0.009,
    0.009,
    -0.023,
-   0.025,
+   0.026,
    0.204,
    0.064,
    0.027,
@@ -478,45 +478,45 @@
   {
    "leader": "garlic_imported",
    "follower": "garlic_local",
-   "weeks": 331,
+   "weeks": 332,
    "corr_same_week": 0.359,
    "corr_leader_1w_earlier": 0.135,
    "best_lag_weeks": 0,
    "best_corr": 0.359,
-   "granger_p_leader_to_follower": 0.372,
-   "granger_p_follower_to_leader": 0.125
+   "granger_p_leader_to_follower": 0.378,
+   "granger_p_follower_to_leader": 0.128
   },
   {
    "leader": "ginger_imported",
    "follower": "ginger_local",
-   "weeks": 310,
-   "corr_same_week": 0.256,
-   "corr_leader_1w_earlier": 0.072,
+   "weeks": 311,
+   "corr_same_week": 0.255,
+   "corr_leader_1w_earlier": 0.071,
    "best_lag_weeks": 0,
-   "best_corr": 0.256,
-   "granger_p_leader_to_follower": 0.765,
-   "granger_p_follower_to_leader": 0.131
+   "best_corr": 0.255,
+   "granger_p_leader_to_follower": 0.766,
+   "granger_p_follower_to_leader": 0.129
   },
   {
    "leader": "chili_dry_imported",
    "follower": "chili_dry_local",
-   "weeks": 331,
+   "weeks": 332,
    "corr_same_week": 0.434,
    "corr_leader_1w_earlier": -0.028,
    "best_lag_weeks": 0,
    "best_corr": 0.434,
-   "granger_p_leader_to_follower": 0.071,
+   "granger_p_leader_to_follower": 0.07,
    "granger_p_follower_to_leader": 0.005
   },
   {
    "leader": "palm_loose",
    "follower": "soybean_loose",
-   "weeks": 329,
+   "weeks": 330,
    "corr_same_week": 0.622,
    "corr_leader_1w_earlier": 0.28,
    "best_lag_weeks": 0,
    "best_corr": 0.622,
-   "granger_p_leader_to_follower": 0.361,
+   "granger_p_leader_to_follower": 0.359,
    "granger_p_follower_to_leader": 0.006
   }
  ]
