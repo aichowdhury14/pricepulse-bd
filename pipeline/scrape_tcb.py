@@ -161,6 +161,9 @@ def download_all(session: requests.Session, entries: dict[str, dict]) -> tuple[i
     return sum(results), len(results) - sum(results)
 
 
+TCB_UNREACHABLE = 75  # EX_TEMPFAIL: try again later
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="crawl every listing page")
@@ -169,7 +172,13 @@ def main() -> None:
     session = make_session()
     entries = load_manifest()
     print(f"Manifest has {len(entries)} files. Crawling listing...")
-    added = crawl(session, entries, full=args.full or not entries)
+    try:
+        added = crawl(session, entries, full=args.full or not entries)
+    except (requests.ConnectionError, requests.Timeout) as e:
+        # tcb.gov.bd regularly stops answering GitHub's runners for a while. Exit with a
+        # distinct code so the workflow can wait and retry instead of failing outright.
+        print(f"TCB unreachable: {type(e).__name__}", flush=True)
+        sys.exit(TCB_UNREACHABLE)
     print(f"{added} new listing entries.")
     ok, failed = download_all(session, entries)
     save_manifest(entries)

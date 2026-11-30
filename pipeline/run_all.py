@@ -13,4 +13,6 @@ STEPS = ["scrape_tcb.py", "parse_tcb.py", "build_dataset.py", "fetch_wfp.py"]
 
 for step in STEPS:
     print(f"\n=== {step} ===", flush=True)
-    subprocess.run([sys.executable, str(HERE / step)], check=True)
+    rc = subprocess.run([sys.executable, str(HERE / step)]).returncode
+    if rc:
+        sys.exit(rc)  # pass the step's code on (75 = TCB unreachable, retry later)

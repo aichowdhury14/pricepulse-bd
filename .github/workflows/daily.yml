@@ -2,13 +2,11 @@ name: Daily data refresh
 
 on:
   schedule:
-    # GitHub starts scheduled runs late (often hours) and can drop them at busy times,
-    # so check several times a day at off-peak minutes. A run with no new TCB data
-    # stops after the scrape (~1 min) and commits/deploys nothing.
-    - cron: "13 13 * * *"   # 19:13 Dhaka, after TCB usually publishes
-    - cron: "43 15 * * *"   # 21:43 Dhaka
-    - cron: "17 18 * * *"   # 00:17 Dhaka
-    - cron: "7 3 * * *"     # 09:07 Dhaka, catches sheets posted late the day before
+    # Every 2 hours at an off-peak minute. GitHub starts scheduled runs late and can
+    # drop them, and tcb.gov.bd is often briefly unreachable from GitHub, so frequent
+    # checks are what keep the site current. A run with no new TCB data stops after
+    # the scrape (~1 min) and commits/deploys nothing. Public repo: minutes are free.
+    - cron: "13 */2 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -30,7 +28,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     env:
       MPLBACKEND: Agg
     steps:
@@ -43,8 +41,20 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # Exit code 75 = tcb.gov.bd did not answer. Wait and retry; if it stays down,
+      # end quietly (the next scheduled run tries again) instead of failing the run.
       - name: Scrape, parse and rebuild the dataset
-        run: python pipeline/run_all.py
+        run: |
+          for attempt in 1 2 3; do
+            rc=0; python pipeline/run_all.py || rc=$?
+            [ "$rc" -eq 0 ] && exit 0
+            [ "$rc" -ne 75 ] && exit "$rc"
+            if [ "$attempt" -lt 3 ]; then
+              echo "TCB unreachable (attempt $attempt of 3), retrying in 8 minutes..."
+              sleep 480
+            fi
+          done
+          echo "::warning::tcb.gov.bd unreachable for ~30 min; skipping this run, the next scheduled one will retry."
 
       - name: Any new prices?
         id: data
@@ -108,3 +118,24 @@ jobs:
             exit 0
           fi
           npx --yes vercel@62.1.0 deploy --prod --yes --token "$VERCEL_TOKEN"
+
+      # Watchdog: the one failure worth an email. Short TCB outages are retried above;
+      # this fires only if the published data has stopped moving for a week (TCB
+      # publishes Sun-Thu, so a normal weekend is a 2-3 day gap; a long Eid holiday
+      # can also trip it, and it clears by itself once TCB resumes).
+      - name: Data freshness check
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, sys
+          from datetime import date, datetime, timedelta, timezone
+          meta = json.load(open("site/data/app.json", encoding="utf-8"))["meta"]
+          through = date.fromisoformat(meta["data_through"])
+          today = datetime.now(timezone(timedelta(hours=6))).date()  # Dhaka
+          age = (today - through).days
+          print(f"Site data through {through} ({age} days old, Dhaka date {today}).")
+          if age > 7:
+              print(f"::error::No new TCB prices for {age} days. Check https://tcb.gov.bd/pages/daily-rmps "
+                    "and the scrape logs (TCB holiday, site change, or blocked).")
+              sys.exit(1)
+          PY
