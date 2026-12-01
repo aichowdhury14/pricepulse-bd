@@ -2,11 +2,20 @@ name: Daily data refresh
 
 on:
   schedule:
-    # Every 2 hours at an off-peak minute. GitHub starts scheduled runs late and can
-    # drop them, and tcb.gov.bd is often briefly unreachable from GitHub, so frequent
-    # checks are what keep the site current. A run with no new TCB data stops after
-    # the scrape (~1 min) and commits/deploys nothing. Public repo: minutes are free.
-    - cron: "13 */2 * * *"
+    # Eight fixed times a day at off-peak minutes. GitHub starts scheduled runs late and
+    # can drop them, and tcb.gov.bd is often briefly unreachable from GitHub, so frequent
+    # checks keep the site current. Separate fixed entries, not "*/2": with
+    # "13 */2 * * *" GitHub fired only 1 run in 26 hours (Nov 30-Dec 1), while fixed
+    # entries fired nearly every time. A run with no new TCB data stops after the
+    # scrape (~1 min) and commits/deploys nothing. Public repo: minutes are free.
+    - cron: "7 3 * * *"     # 09:07 Dhaka
+    - cron: "37 6 * * *"    # 12:37 Dhaka
+    - cron: "47 9 * * *"    # 15:47 Dhaka
+    - cron: "13 11 * * *"   # 17:13 Dhaka
+    - cron: "13 13 * * *"   # 19:13 Dhaka
+    - cron: "43 15 * * *"   # 21:43 Dhaka
+    - cron: "17 18 * * *"   # 00:17 Dhaka
+    - cron: "37 21 * * *"   # 03:37 Dhaka
   workflow_dispatch:
     inputs:
       force:

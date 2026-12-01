@@ -182,7 +182,7 @@ Bangla/English, dark mode, keyboard-accessible charts with data-table views,
 colour-blind-safe palette (validated), 390 px mobile layout. Shareable links:
 `?lang=bn`, `?item=onion_local`.
 
-**Daily refresh** (`.github/workflows/daily.yml`, every 2 hours, retries TCB outages, alerts only if data is over a week old): scrape TCB →
+**Daily refresh** (`.github/workflows/daily.yml`, eight times a day, retries TCB outages, alerts only if data is over a week old): scrape TCB →
 rebuild dataset → if prices changed: re-run analysis, re-run the forecast when a new
 Thursday is in (with the look-ahead test first), rebuild site data, commit, and deploy
 to Vercel. Days without a new TCB sheet cost one request and no deployment.
