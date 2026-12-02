@@ -475,6 +475,12 @@
    "core_basket_index": 140.5,
    "import-dependent": 162.8,
    "domestic": 124.6
+  },
+  {
+   "date": "2026-12-01T00:00:00.000",
+   "core_basket_index": 140.5,
+   "import-dependent": 160.7,
+   "domestic": 125.9
   }
  ]
 }

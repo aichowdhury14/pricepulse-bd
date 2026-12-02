@@ -2540,7 +2540,7 @@
    "peak_date": "2026-07-29T00:00:00.000",
    "days_flagged": 13,
    "change_14d_pct": 157.14,
-   "z_peak": 6.05,
+   "z_peak": 6.2,
    "price_before": 110.0,
    "price_peak": 360.0
   },
@@ -2692,9 +2692,9 @@
    "commodity_id": "clove",
    "name_en": "Clove",
    "start": "2026-11-25T00:00:00.000",
-   "end": "2026-11-29T00:00:00.000",
+   "end": "2026-12-02T00:00:00.000",
    "peak_date": "2026-11-25T00:00:00.000",
-   "days_flagged": 5,
+   "days_flagged": 8,
    "change_14d_pct": 11.48,
    "z_peak": 5.43,
    "price_before": 1525.0,
@@ -2919,16 +2919,16 @@
    "price_peak": 46.0
   },
   {
-   "commodity_id": "onion_local",
-   "name_en": "Onion, local",
+   "commodity_id": "palm_super_loose",
+   "name_en": "Super palm oil, loose",
    "start": "2022-03-24T00:00:00.000",
-   "end": "2022-03-25T00:00:00.000",
+   "end": "2022-03-26T00:00:00.000",
    "peak_date": "2022-03-24T00:00:00.000",
-   "days_flagged": 2,
-   "change_14d_pct": -41.67,
-   "z_peak": -4.13,
-   "price_before": 60.0,
-   "price_peak": 30.0
+   "days_flagged": 3,
+   "change_14d_pct": -10.69,
+   "z_peak": -6.2,
+   "price_before": 159.0,
+   "price_peak": 142.0
   },
   {
    "commodity_id": "soybean_loose",
@@ -2943,16 +2943,16 @@
    "price_peak": 147.5
   },
   {
-   "commodity_id": "palm_super_loose",
-   "name_en": "Super palm oil, loose",
+   "commodity_id": "onion_local",
+   "name_en": "Onion, local",
    "start": "2022-03-24T00:00:00.000",
-   "end": "2022-03-26T00:00:00.000",
+   "end": "2022-03-25T00:00:00.000",
    "peak_date": "2022-03-24T00:00:00.000",
-   "days_flagged": 3,
-   "change_14d_pct": -10.69,
-   "z_peak": -6.2,
-   "price_before": 159.0,
-   "price_peak": 142.0
+   "days_flagged": 2,
+   "change_14d_pct": -41.67,
+   "z_peak": -4.13,
+   "price_before": 60.0,
+   "price_peak": 30.0
   },
   {
    "commodity_id": "chicken_local",
@@ -3495,18 +3495,6 @@
    "price_peak": 2700.0
   },
   {
-   "commodity_id": "rui",
-   "name_en": "Rui fish",
-   "start": "2024-02-28T00:00:00.000",
-   "end": "2024-03-07T00:00:00.000",
-   "peak_date": "2024-03-03T00:00:00.000",
-   "days_flagged": 9,
-   "change_14d_pct": -13.7,
-   "z_peak": -7.37,
-   "price_before": 365.0,
-   "price_peak": 315.0
-  },
-  {
    "commodity_id": "hilsa",
    "name_en": "Hilsa (ilish)",
    "start": "2024-02-28T00:00:00.000",
@@ -3517,6 +3505,18 @@
    "z_peak": -7.16,
    "price_before": 1125.0,
    "price_peak": 975.0
+  },
+  {
+   "commodity_id": "rui",
+   "name_en": "Rui fish",
+   "start": "2024-02-28T00:00:00.000",
+   "end": "2024-03-07T00:00:00.000",
+   "peak_date": "2024-03-03T00:00:00.000",
+   "days_flagged": 9,
+   "change_14d_pct": -13.7,
+   "z_peak": -7.37,
+   "price_before": 365.0,
+   "price_peak": 315.0
   },
   {
    "commodity_id": "garlic_local",
@@ -3915,18 +3915,6 @@
    "price_peak": 200.0
   },
   {
-   "commodity_id": "rod_40",
-   "name_en": "MS rod, 40 grade",
-   "start": "2025-05-14T00:00:00.000",
-   "end": "2025-05-27T00:00:00.000",
-   "peak_date": "2025-05-14T00:00:00.000",
-   "days_flagged": 14,
-   "change_14d_pct": -17.09,
-   "z_peak": -9.37,
-   "price_before": 87750.0,
-   "price_peak": 72750.0
-  },
-  {
    "commodity_id": "hilsa",
    "name_en": "Hilsa (ilish)",
    "start": "2025-05-14T00:00:00.000",
@@ -3937,6 +3925,18 @@
    "z_peak": -12.13,
    "price_before": 1625.0,
    "price_peak": 1275.0
+  },
+  {
+   "commodity_id": "rod_40",
+   "name_en": "MS rod, 40 grade",
+   "start": "2025-05-14T00:00:00.000",
+   "end": "2025-05-27T00:00:00.000",
+   "peak_date": "2025-05-14T00:00:00.000",
+   "days_flagged": 14,
+   "change_14d_pct": -17.09,
+   "z_peak": -9.37,
+   "price_before": 87750.0,
+   "price_peak": 72750.0
   },
   {
    "commodity_id": "chili_dry_local",
@@ -4083,18 +4083,6 @@
    "price_peak": 335.0
   },
   {
-   "commodity_id": "garlic_local",
-   "name_en": "Garlic, local",
-   "start": "2025-12-01T00:00:00.000",
-   "end": "2025-12-01T00:00:00.000",
-   "peak_date": "2025-12-01T00:00:00.000",
-   "days_flagged": 1,
-   "change_14d_pct": -18.75,
-   "z_peak": -3.57,
-   "price_before": 120.0,
-   "price_peak": 97.5
-  },
-  {
    "commodity_id": "eggs",
    "name_en": "Eggs, farm",
    "start": "2025-12-01T00:00:00.000",
@@ -4105,6 +4093,18 @@
    "z_peak": -5.27,
    "price_before": 45.0,
    "price_peak": 40.5
+  },
+  {
+   "commodity_id": "garlic_local",
+   "name_en": "Garlic, local",
+   "start": "2025-12-01T00:00:00.000",
+   "end": "2025-12-01T00:00:00.000",
+   "peak_date": "2025-12-01T00:00:00.000",
+   "days_flagged": 1,
+   "change_14d_pct": -18.75,
+   "z_peak": -3.57,
+   "price_before": 120.0,
+   "price_peak": 97.5
   },
   {
    "commodity_id": "potato",
@@ -4273,6 +4273,18 @@
    "z_peak": -4.35,
    "price_before": 200.0,
    "price_peak": 165.0
+  },
+  {
+   "commodity_id": "ginger_imported",
+   "name_en": "Ginger, imported",
+   "start": "2026-12-02T00:00:00.000",
+   "end": "2026-12-02T00:00:00.000",
+   "peak_date": "2026-12-02T00:00:00.000",
+   "days_flagged": 1,
+   "change_14d_pct": -16.67,
+   "z_peak": -3.5,
+   "price_before": 180.0,
+   "price_peak": 150.0
   }
  ],
  "known_shock_recall": [

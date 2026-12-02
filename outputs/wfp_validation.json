@@ -72,12 +72,12 @@
  {
   "commodity_id": "green_chili",
   "wfp_commodity": "Chili (green)",
-  "months": 14,
+  "months": 15,
   "from": "2025-02-01T00:00:00.000",
   "to": "2026-07-01T00:00:00.000",
-  "level_corr": 0.849,
-  "change_corr": 0.412,
-  "median_ratio_tcb_to_wfp": 0.951
+  "level_corr": 0.762,
+  "change_corr": 0.235,
+  "median_ratio_tcb_to_wfp": 0.956
  },
  {
   "commodity_id": "eggs",
