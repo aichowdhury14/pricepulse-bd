@@ -147,4 +147,13 @@ jobs:
               print(f"::error::No new TCB prices for {age} days. Check https://tcb.gov.bd/pages/daily-rmps "
                     "and the scrape logs (TCB holiday, site change, or blocked).")
               sys.exit(1)
+          # TCB listed a newer report than the site has: we downloaded it but could not
+          # use it (e.g. the Excel -> PDF switch on 30 Nov 2026). Fail at once, not in a week.
+          import csv
+          with open("data/reference/tcb_manifest.csv", encoding="utf-8") as f:
+              listed = max(r["listed_date"] for r in csv.DictReader(f) if r["listed_date"])
+          if date.fromisoformat(listed) > through:
+              print(f"::error::TCB published a report for {listed} but the site data ends {through}: "
+                    "the new file was not parsed. Check the 'Scrape, parse' step log.")
+              sys.exit(1)
           PY
