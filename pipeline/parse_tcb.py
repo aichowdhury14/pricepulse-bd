@@ -29,6 +29,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from parse_tcb_pdf import parse_pdf
+
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "raw" / "tcb"
 OBS_DIR = ROOT / "data" / "processed" / "tcb_observations"  # one CSV per report month
@@ -150,7 +152,8 @@ def parse_file(path: Path) -> list[dict]:
 
 
 def main(full: bool = False) -> None:
-    files = sorted(RAW_DIR.glob("*.xlsx"))
+    # TCB published Excel until 29 Nov 2026 and PDF from 30 Nov (see parse_tcb_pdf.py)
+    files = sorted([*RAW_DIR.glob("*.xlsx"), *RAW_DIR.glob("*.pdf")], key=lambda p: p.name)
     existing = pd.DataFrame() if full else load_observations()
     old_log = (pd.read_csv(QUALITY_LOG) if QUALITY_LOG.exists() and not full
                else pd.DataFrame(columns=["file", "error", "reason"]))
@@ -160,7 +163,14 @@ def main(full: bool = False) -> None:
     out, failures = [], []
     for i, f in enumerate(files, 1):
         try:
-            rows = parse_file(f)
+            if f.suffix.lower() == ".pdf":
+                # names are recovered by matching lagged prices against what is
+                # already stored, including reports parsed earlier in this run
+                known = pd.concat([existing if not existing.empty else load_observations(),
+                                   pd.DataFrame(out)], ignore_index=True)
+                rows = parse_pdf(f, known)
+            else:
+                rows = parse_file(f)
             if not rows:
                 raise ValueError("no rows")
             out.extend(rows)
