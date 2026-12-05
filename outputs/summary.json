@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T17:57:08",
- "data_through": "2026-12-02",
+ "generated": "2026-12-05T11:48:43",
+ "data_through": "2026-12-04",
  "core_basket_index_latest": 140.5,
  "import_vs_domestic": {
   "n_import": 19,
@@ -20,6 +20,6 @@
  "festival_significant_q10": {
   "Eid-ul-Adha": 7,
   "Eid-ul-Fitr": 9,
-  "Ramadan": 10
+  "Ramadan": 9
  }
 }

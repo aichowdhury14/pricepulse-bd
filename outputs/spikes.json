@@ -2540,7 +2540,7 @@
    "peak_date": "2026-07-29T00:00:00.000",
    "days_flagged": 13,
    "change_14d_pct": 157.14,
-   "z_peak": 6.2,
+   "z_peak": 6.36,
    "price_before": 110.0,
    "price_peak": 360.0
   },
@@ -2692,25 +2692,25 @@
    "commodity_id": "clove",
    "name_en": "Clove",
    "start": "2026-11-25T00:00:00.000",
-   "end": "2026-12-02T00:00:00.000",
-   "peak_date": "2026-11-25T00:00:00.000",
-   "days_flagged": 8,
-   "change_14d_pct": 11.48,
-   "z_peak": 5.43,
+   "end": "2026-12-04T00:00:00.000",
+   "peak_date": "2026-12-04T00:00:00.000",
+   "days_flagged": 10,
+   "change_14d_pct": 14.75,
+   "z_peak": 6.88,
    "price_before": 1525.0,
-   "price_peak": 1700.0
+   "price_peak": 1750.0
   },
   {
    "commodity_id": "cinnamon",
    "name_en": "Cinnamon",
    "start": "2026-11-26T00:00:00.000",
-   "end": "2026-11-29T00:00:00.000",
-   "peak_date": "2026-11-26T00:00:00.000",
-   "days_flagged": 4,
-   "change_14d_pct": 11.11,
-   "z_peak": 5.27,
+   "end": "2026-12-04T00:00:00.000",
+   "peak_date": "2026-12-03T00:00:00.000",
+   "days_flagged": 6,
+   "change_14d_pct": 13.64,
+   "z_peak": 6.39,
    "price_before": 540.0,
-   "price_peak": 600.0
+   "price_peak": 625.0
   }
  ],
  "down": [
@@ -4230,13 +4230,13 @@
    "commodity_id": "green_chili",
    "name_en": "Green chilli",
    "start": "2026-08-12T00:00:00.000",
-   "end": "2026-08-19T00:00:00.000",
+   "end": "2026-08-20T00:00:00.000",
    "peak_date": "2026-08-12T00:00:00.000",
-   "days_flagged": 8,
+   "days_flagged": 9,
    "change_14d_pct": -58.33,
    "z_peak": -5.6,
    "price_before": 360.0,
-   "price_peak": 120.0
+   "price_peak": 115.0
   },
   {
    "commodity_id": "cucumber",
@@ -4278,9 +4278,9 @@
    "commodity_id": "ginger_imported",
    "name_en": "Ginger, imported",
    "start": "2026-12-02T00:00:00.000",
-   "end": "2026-12-02T00:00:00.000",
+   "end": "2026-12-03T00:00:00.000",
    "peak_date": "2026-12-02T00:00:00.000",
-   "days_flagged": 1,
+   "days_flagged": 2,
    "change_14d_pct": -16.67,
    "z_peak": -3.5,
    "price_before": 180.0,
