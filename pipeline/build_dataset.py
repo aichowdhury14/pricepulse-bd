@@ -20,6 +20,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from make_item_map import COMMODITIES, rule
 from parse_tcb import load_observations
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,21 +29,54 @@ REF = ROOT / "data" / "reference"
 
 LAG_OFFSET = {"week": pd.DateOffset(days=7), "month": pd.DateOffset(months=1),
               "year": pd.DateOffset(years=1)}
+SPLIT_ITEMS = ("rice_fine", "rice_medium")  # printed as two rows each since 2 Dec 2026
 LAG_PRIORITY = {"today": 0, "week": 1, "month": 2, "year": 3}
+
+
+def map_items(obs: pd.DataFrame, verbose: bool = False) -> pd.DataFrame:
+    """Add commodity_id ("" = not tracked) from tcb_item_map.csv.
+
+    TCB keeps renaming rows ("মুরগী(ব্রয়লার)" -> "মুরগী (ব্রয়লার)"). A label missing from
+    the map falls back to the keyword rules that built the map, unless the same report
+    already has that commodity under another label (then it may be a different product).
+    """
+    m = pd.read_csv(REF / "tcb_item_map.csv").fillna("")
+    obs = obs.copy()
+    obs[["item_raw", "unit_raw"]] = obs[["item_raw", "unit_raw"]].fillna("")
+    obs = obs.merge(m, on=["item_raw", "unit_raw"], how="left")
+    new = obs["commodity_id"].isna()
+    if new.any():
+        have = set(zip(obs.loc[~new, "source_file"], obs.loc[~new, "commodity_id"]))
+        for (item, unit), g in obs[new].groupby(["item_raw", "unit_raw"]):
+            cid = rule(item, unit) or ""
+            if cid not in COMMODITIES or any((f, cid) in have for f in g["source_file"].unique()):
+                cid = ""
+            obs.loc[g.index, "commodity_id"] = cid
+            if verbose:
+                print(f"New label '{item}' ({unit}): "
+                      + (f"mapped to {cid} by keyword" if cid else "UNMAPPED, add it to tcb_item_map.csv"))
+    return obs
+
+
+def combine_split_rows(obs: pd.DataFrame) -> pd.DataFrame:
+    """One row per report, lag and commodity.
+
+    From 2 Dec 2026 TCB prints fine rice as two rows (Nazir, Miniket) and medium rice as
+    two (Pajam, Atash); before that each pair was one row with the range over both. Taking
+    the lowest min and highest max restores the old definition, so the series stays
+    comparable (1 Dec: 75-90 in one row; 2 Dec: Nazir 80-90 + Miniket 75-85 = 75-90).
+    """
+    keys = ["source_file", "report_date", "lag", "obs_date", "commodity_id"]
+    return (obs.groupby(keys, as_index=False, dropna=False)
+               .agg(price_min=("price_min", "min"), price_max=("price_max", "max")))
 
 
 def load() -> pd.DataFrame:
     obs = load_observations()
     obs["report_date"] = pd.to_datetime(obs["report_date"])
     obs["obs_date"] = pd.to_datetime(obs["obs_date"], errors="coerce")
-    m = pd.read_csv(REF / "tcb_item_map.csv").fillna("")
-    obs[["item_raw", "unit_raw"]] = obs[["item_raw", "unit_raw"]].fillna("")
-    obs = obs.merge(m, on=["item_raw", "unit_raw"], how="left")
-    unmapped = obs[obs["commodity_id"].isna()][["item_raw", "unit_raw"]].drop_duplicates()
-    if len(unmapped):
-        print(f"WARNING: {len(unmapped)} unmapped labels; add them to tcb_item_map.csv:")
-        print(unmapped.to_string(index=False))
-    obs = obs[obs["commodity_id"].fillna("") != ""].copy()
+    obs = map_items(obs, verbose=True)
+    obs = obs[obs["commodity_id"] != ""].copy()
 
     # obs_date missing in the header -> derive from report date and lag
     for lag, off in LAG_OFFSET.items():
@@ -50,6 +84,8 @@ def load() -> pd.DataFrame:
         obs.loc[sel, "obs_date"] = obs.loc[sel, "report_date"] - off
     sel = (obs["lag"] == "today") & obs["obs_date"].isna()
     obs.loc[sel, "obs_date"] = obs.loc[sel, "report_date"]
+    split = obs["commodity_id"].isin(SPLIT_ITEMS)
+    obs = pd.concat([obs[~split], combine_split_rows(obs[split])], ignore_index=True)
     obs["price_mid"] = (obs["price_min"] + obs["price_max"]) / 2
     return obs
 

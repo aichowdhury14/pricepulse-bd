@@ -39,7 +39,7 @@ Walk-throughs with caveats: [`notebooks/02_analysis.ipynb`](notebooks/02_analysi
 
 | Source | Coverage | Granularity | Notes |
 |---|---|---|---|
-| [TCB daily retail market price](https://tcb.gov.bd/pages/daily-rmps) | Dhaka, May 2020 – today | daily, min/max | Bangla Excel sheet per working day, scraped |
+| [TCB daily retail market price](https://tcb.gov.bd/pages/daily-rmps) | Dhaka, May 2020 – today | daily, min/max | Bangla sheet per report day (Excel, PDF or scanned PDF), scraped |
 | [WFP food prices for Bangladesh](https://data.humdata.org/dataset/wfp-food-prices-for-bangladesh) (HDX, CC BY-IGO) | 124 markets, 2004 – 2026 | monthly | district-level view |
 
 ### Clean dataset — `data/processed/tcb_daily.csv`
@@ -80,8 +80,10 @@ Full metrics: `data/reference/quality_report.json`.
 
 ```
 pipeline/
-  scrape_tcb.py     crawl listing → manifest → download new Excel files (incremental)
-  parse_tcb.py      Excel → tidy observations, partitioned by month (incremental)
+  scrape_tcb.py     crawl listing → manifest → download new report files (incremental)
+  parse_tcb.py      reports → tidy observations, partitioned by month (incremental)
+  parse_tcb_pdf.py  PDF reports with text; parse_tcb_scan.py: scanned ones (digit template matching)
+  match_tcb_rows.py identifies PDF rows by order + past prices, verifies them against the printed % change
   make_item_map.py  one-off bootstrap of the label → commodity mapping (CSV is the truth)
   build_dataset.py  map, validate, backfill, clean → tcb_daily.csv + quality report
   fetch_wfp.py      WFP district prices from HDX

@@ -129,9 +129,9 @@ jobs:
           npx --yes vercel@62.1.0 deploy --prod --yes --token "$VERCEL_TOKEN"
 
       # Watchdog: the one failure worth an email. Short TCB outages are retried above;
-      # this fires only if the published data has stopped moving for a week (TCB
-      # publishes Sun-Thu, so a normal weekend is a 2-3 day gap; a long Eid holiday
-      # can also trip it, and it clears by itself once TCB resumes).
+      # this fires if the published data has stopped moving for a week (a long Eid
+      # holiday can also trip it, and it clears by itself once TCB resumes), if TCB has
+      # a report the site lacks, or if the newest report was only partly understood.
       - name: Data freshness check
         if: always()
         run: |
@@ -155,5 +155,17 @@ jobs:
           if date.fromisoformat(listed) > through:
               print(f"::error::TCB published a report for {listed} but the site data ends {through}: "
                     "the new file was not parsed. Check the 'Scrape, parse' step log.")
+              sys.exit(1)
+          # The newest report was read but items are missing (e.g. TCB renamed 7 rows on
+          # 5 Dec 2026 and they silently dropped out).
+          import pandas as pd
+          d = pd.read_csv("data/processed/tcb_daily.csv")
+          days = sorted(d["date"].unique())
+          usual = set.intersection(*(set(d.loc[d["date"] == x, "commodity_id"]) for x in days[-11:-4]))
+          missing = sorted(usual - set(d.loc[d["date"] == days[-1], "commodity_id"]))
+          print(f"Items missing from the newest report: {missing or 'none'}")
+          if len(missing) >= 3:
+              print(f"::error::{len(missing)} items missing on {days[-1]}: {', '.join(missing)}. "
+                    "Check the 'Scrape, parse' step log for skipped or unmapped rows.")
               sys.exit(1)
           PY

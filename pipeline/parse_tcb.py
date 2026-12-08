@@ -29,7 +29,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from parse_tcb_pdf import parse_pdf
+from parse_tcb_pdf import is_scan, parse_pdf
+from parse_tcb_scan import parse_scan
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "raw" / "tcb"
@@ -152,7 +153,8 @@ def parse_file(path: Path) -> list[dict]:
 
 
 def main(full: bool = False) -> None:
-    # TCB published Excel until 29 Nov 2026 and PDF from 30 Nov (see parse_tcb_pdf.py)
+    # TCB published Excel until 29 Nov 2026; since then it varies by day between Excel,
+    # PDF with text (parse_tcb_pdf.py) and scanned PDF (parse_tcb_scan.py)
     files = sorted([*RAW_DIR.glob("*.xlsx"), *RAW_DIR.glob("*.pdf")], key=lambda p: p.name)
     existing = pd.DataFrame() if full else load_observations()
     old_log = (pd.read_csv(QUALITY_LOG) if QUALITY_LOG.exists() and not full
@@ -168,7 +170,7 @@ def main(full: bool = False) -> None:
                 # already stored, including reports parsed earlier in this run
                 known = pd.concat([existing if not existing.empty else load_observations(),
                                    pd.DataFrame(out)], ignore_index=True)
-                rows = parse_pdf(f, known)
+                rows = parse_scan(f, known) if is_scan(f) else parse_pdf(f, known)
             else:
                 rows = parse_file(f)
             if not rows:

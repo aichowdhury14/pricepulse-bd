@@ -1,7 +1,9 @@
 item_raw,unit_raw,commodity_id,note
 তেজপাতা,50.00-52.00,,excluded: misaligned row (price in unit cell)
+পাঙ্গাস,প্রতি কেজি,,not tracked: new in Dec 2026
 পাম অলিন (বোতল),৫ লিটার,,"excluded: listed on 4 days only (Apr 2025), 2L/5L prices swapped"
 পাম অলিন (বোতল),2 লিটার,,"excluded: listed on 4 days only (Apr 2025), 2L/5L prices swapped"
+মুরগী (সোনালী),প্রতি কেজি,,not tracked: new in Dec 2026
 এ্যাংকর ডাল,প্রতি কেজি,anchor_dal,
 আটা সাদা (খোলা),প্রতি কেজি,atta_loose,
 আটা (প্যাকেট),প্রতি কেজি প্যাঃ,atta_pkt,
@@ -9,6 +11,7 @@ item_raw,unit_raw,commodity_id,note
 গরু,প্রতি কেজি,beef,
 বেগুন,প্রতি কেজি,brinjal,
 এলাচ(ছোট),প্রতি কেজি,cardamom,
+মুরগী (ব্রয়লার),প্রতি কেজি,chicken_broiler,
 মুরগী(ব্রয়লার),প্রতি কেজি,chicken_broiler,
 মুরগী (দেশী),প্রতি কেজি,chicken_local,
 ছোলা (মানভেদে),প্রতি কেজি,chickpea,
@@ -19,6 +22,7 @@ item_raw,unit_raw,commodity_id,note
 ধনে,প্রতি কেজি,coriander,
 শসা,প্রতি কেজি,cucumber,
 জিরা,প্রতি কেজি,cumin,
+খেজুর (সাধারণ মানের),প্রতি কেজি,dates,
 খেজুর(সাধারণ মানের),প্রতি কেজি,dates,
 ডিম (ফার্ম),প্রতি হালি,eggs,
 রসুন (আমদানি),প্রতি কেজি,garlic_imported,
@@ -35,6 +39,7 @@ item_raw,unit_raw,commodity_id,note
 আদা (দেশী)(নতুন),প্রতি কেজি,ginger_local,
 কাঁচামরিচ,প্রতি কেজি,green_chili,
 ইলিশ,প্রতি কেজি,hilsa,
+ইলিশ (ওজন ভেদে),প্রতি কেজি,hilsa,
 লেবু,প্রতি হালি,lemon,
 মশুর ডাল (বড় দানা),প্রতি কেজি,lentil_bold,
 মশুর ডাল (ছোট দানা),প্রতি কেজি,lentil_fine,
@@ -62,11 +67,16 @@ item_raw,unit_raw,commodity_id,note
 "আলু (নতুন, মানভেদে)",প্রতি কেজি,potato,
 আলু (নতুন/পুরাতন),প্রতি কেজি,potato,
 আলু (নতুন/পুরাতন)(মানভেদে),প্রতি কেজি,potato,
+আলু (পুরাতন),প্রতি কেজি,potato,
 আলু (মানভেদে),প্রতি কেজি,potato,
 চাল সুগন্ধী (পোলাও),প্রতি কেজি,rice_aromatic,
 চাল সুগন্ধী (পোলাও),প্রতি কেজি প্যাঃ,rice_aromatic_pkt,
 চাল (মোটা)/স্বর্ণা/চায়না ইরি,প্রতি কেজি,rice_coarse,
+চাল সরু (নাজির),প্রতি কেজি,rice_fine,since Dec 2026 listed separately; combined in build_dataset
 চাল সরু (নাজির/মিনিকেট),প্রতি কেজি,rice_fine,
+চাল সরু (মিনিকেট),প্রতি কেজি,rice_fine,since Dec 2026 listed separately; combined in build_dataset
+চাল (মাঝারী)(আটাশ),প্রতি কেজি,rice_medium,since Dec 2026 listed separately; combined in build_dataset
+চাল (মাঝারী)(পাইজাম),প্রতি কেজি,rice_medium,since Dec 2026 listed separately; combined in build_dataset
 চাল (মাঝারী)পাইজাম/আটাশ,প্রতি কেজি,rice_medium,
 চাল (মাঝারী)পাইজাম/লতা,প্রতি কেজি,rice_medium,
 রাইস ব্রান তেল (বোতল),১ লিটার,ricebran_1l,
@@ -74,6 +84,7 @@ item_raw,unit_raw,commodity_id,note
 "এম,এস রড( ৪০ গ্রেড)",প্রতি মেঃটন,rod_40,
 "এম,এস রড (৬০ গ্রেড)",প্রতি মেঃটন,rod_60,
 রুই,প্রতি কেজি,rui,
+লবণ (প্যাঃ)আয়োডিনযুক্ত,প্রতি কেজি,salt,
 লবণ(প্যাঃ)আয়োডিনযুক্ত,প্রতি কেজি,salt,
 লবণ(প্যাঃ)আয়োডিনযুক্ত(মানভেদে),প্রতি কেজি,salt,
 সয়াবিন তেল (বোতল),১ লিটার,soybean_1l,
