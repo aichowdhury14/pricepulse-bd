@@ -1,13 +1,13 @@
 {
-  "generated_from_reports": 1419,
+  "generated_from_reports": 1421,
   "commodities": 61,
   "date_range": [
     "2020-05-17",
-    "2026-12-06"
+    "2026-12-08"
   ],
-  "rows": 106567,
+  "rows": 106700,
   "rows_by_source": {
-    "report": 75916,
+    "report": 76049,
     "backfill_year": 18538,
     "backfill_week": 6563,
     "backfill_month": 5550
@@ -46,24 +46,24 @@
       "report": 298
     },
     "2026": {
-      "report": 311
+      "report": 313
     }
   },
   "self_consistency_vs_original_report": {
     "week": {
-      "pairs": 69291,
-      "exact_match_rate": 0.9981,
+      "pairs": 69306,
+      "exact_match_rate": 0.998,
       "median_abs_pct_err": 0.0,
       "p90_abs_pct_err": 0.0
     },
     "month": {
-      "pairs": 66567,
+      "pairs": 66581,
       "exact_match_rate": 0.9981,
       "median_abs_pct_err": 0.0,
       "p90_abs_pct_err": 0.0
     },
     "year": {
-      "pairs": 46876,
+      "pairs": 46891,
       "exact_match_rate": 0.996,
       "median_abs_pct_err": 0.0,
       "p90_abs_pct_err": 0.0
