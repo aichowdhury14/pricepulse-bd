@@ -1,5 +1,5 @@
 {
- "origin": "2026-12-03",
+ "origin": "2026-12-10",
  "interval_method": "gbm_cqr",
  "point_model": {
   "1": "naive",
@@ -11,17 +11,17 @@
  "evaluation": {
   "period": [
    "2023-02-02",
-   "2026-11-26"
+   "2026-12-03"
   ],
-  "forecasts_scored": 40318,
+  "forecasts_scored": 40542,
   "commodities": 57,
   "point": [
    {
     "h": 1,
     "model": "naive",
-    "n": 10257,
-    "mae_pct": 1.529,
-    "rmse_pct": 4.316,
+    "n": 10313,
+    "mae_pct": 1.53,
+    "rmse_pct": 4.313,
     "rel_mae": 1.0,
     "rel_rmse": 1.0,
     "direction_hit": null,
@@ -30,64 +30,64 @@
    {
     "h": 1,
     "model": "drift",
-    "n": 10257,
-    "mae_pct": 1.708,
-    "rmse_pct": 4.363,
+    "n": 10313,
+    "mae_pct": 1.709,
+    "rmse_pct": 4.361,
     "rel_mae": 1.117,
     "rel_rmse": 1.011,
     "direction_hit": 0.489,
-    "share_called": 0.166
+    "share_called": 0.165
    },
    {
     "h": 1,
     "model": "seasonal",
-    "n": 10257,
-    "mae_pct": 2.79,
-    "rmse_pct": 6.147,
-    "rel_mae": 1.825,
+    "n": 10313,
+    "mae_pct": 2.789,
+    "rmse_pct": 6.142,
+    "rel_mae": 1.823,
     "rel_rmse": 1.424,
-    "direction_hit": 0.529,
-    "share_called": 0.338
+    "direction_hit": 0.528,
+    "share_called": 0.337
    },
    {
     "h": 1,
     "model": "ses",
-    "n": 10257,
-    "mae_pct": 1.583,
-    "rmse_pct": 4.333,
-    "rel_mae": 1.036,
+    "n": 10313,
+    "mae_pct": 1.584,
+    "rmse_pct": 4.33,
+    "rel_mae": 1.035,
     "rel_rmse": 1.004,
-    "direction_hit": 0.583,
-    "share_called": 0.06
+    "direction_hit": 0.581,
+    "share_called": 0.059
    },
    {
     "h": 1,
     "model": "gbm",
-    "n": 10257,
-    "mae_pct": 1.964,
-    "rmse_pct": 4.482,
-    "rel_mae": 1.285,
+    "n": 10313,
+    "mae_pct": 1.965,
+    "rmse_pct": 4.483,
+    "rel_mae": 1.284,
     "rel_rmse": 1.039,
     "direction_hit": 0.558,
-    "share_called": 0.392
+    "share_called": 0.391
    },
    {
     "h": 1,
     "model": "gbm_median",
-    "n": 10257,
-    "mae_pct": 1.54,
-    "rmse_pct": 4.325,
+    "n": 10313,
+    "mae_pct": 1.542,
+    "rmse_pct": 4.323,
     "rel_mae": 1.008,
     "rel_rmse": 1.002,
-    "direction_hit": 0.5,
+    "direction_hit": 0.495,
     "share_called": 0.015
    },
    {
     "h": 2,
     "model": "naive",
-    "n": 10136,
-    "mae_pct": 2.468,
-    "rmse_pct": 6.106,
+    "n": 10192,
+    "mae_pct": 2.471,
+    "rmse_pct": 6.103,
     "rel_mae": 1.0,
     "rel_rmse": 1.0,
     "direction_hit": null,
@@ -96,53 +96,53 @@
    {
     "h": 2,
     "model": "drift",
-    "n": 10136,
-    "mae_pct": 2.76,
-    "rmse_pct": 6.237,
+    "n": 10192,
+    "mae_pct": 2.763,
+    "rmse_pct": 6.235,
     "rel_mae": 1.118,
     "rel_rmse": 1.022,
-    "direction_hit": 0.482,
-    "share_called": 0.365
+    "direction_hit": 0.481,
+    "share_called": 0.364
    },
    {
     "h": 2,
     "model": "seasonal",
-    "n": 10136,
-    "mae_pct": 4.272,
-    "rmse_pct": 8.585,
-    "rel_mae": 1.731,
-    "rel_rmse": 1.406,
-    "direction_hit": 0.529,
-    "share_called": 0.47
+    "n": 10192,
+    "mae_pct": 4.269,
+    "rmse_pct": 8.576,
+    "rel_mae": 1.728,
+    "rel_rmse": 1.405,
+    "direction_hit": 0.528,
+    "share_called": 0.469
    },
    {
     "h": 2,
     "model": "ses",
-    "n": 10136,
-    "mae_pct": 2.507,
-    "rmse_pct": 6.117,
+    "n": 10192,
+    "mae_pct": 2.51,
+    "rmse_pct": 6.115,
     "rel_mae": 1.016,
     "rel_rmse": 1.002,
-    "direction_hit": 0.568,
+    "direction_hit": 0.565,
     "share_called": 0.059
    },
    {
     "h": 2,
     "model": "gbm",
-    "n": 10136,
-    "mae_pct": 3.131,
-    "rmse_pct": 6.299,
-    "rel_mae": 1.268,
+    "n": 10192,
+    "mae_pct": 3.132,
+    "rmse_pct": 6.301,
+    "rel_mae": 1.267,
     "rel_rmse": 1.032,
-    "direction_hit": 0.545,
-    "share_called": 0.6
+    "direction_hit": 0.544,
+    "share_called": 0.599
    },
    {
     "h": 2,
     "model": "gbm_median",
-    "n": 10136,
-    "mae_pct": 2.5,
-    "rmse_pct": 6.114,
+    "n": 10192,
+    "mae_pct": 2.502,
+    "rmse_pct": 6.112,
     "rel_mae": 1.013,
     "rel_rmse": 1.001,
     "direction_hit": 0.538,
@@ -151,9 +151,9 @@
    {
     "h": 3,
     "model": "naive",
-    "n": 10019,
-    "mae_pct": 3.258,
-    "rmse_pct": 7.574,
+    "n": 10075,
+    "mae_pct": 3.26,
+    "rmse_pct": 7.57,
     "rel_mae": 1.0,
     "rel_rmse": 1.0,
     "direction_hit": null,
@@ -162,31 +162,31 @@
    {
     "h": 3,
     "model": "drift",
-    "n": 10019,
-    "mae_pct": 3.653,
-    "rmse_pct": 7.805,
+    "n": 10075,
+    "mae_pct": 3.655,
+    "rmse_pct": 7.801,
     "rel_mae": 1.121,
     "rel_rmse": 1.031,
-    "direction_hit": 0.488,
-    "share_called": 0.524
+    "direction_hit": 0.487,
+    "share_called": 0.523
    },
    {
     "h": 3,
     "model": "seasonal",
-    "n": 10019,
-    "mae_pct": 5.43,
-    "rmse_pct": 10.455,
-    "rel_mae": 1.667,
-    "rel_rmse": 1.38,
+    "n": 10075,
+    "mae_pct": 5.425,
+    "rmse_pct": 10.441,
+    "rel_mae": 1.664,
+    "rel_rmse": 1.379,
     "direction_hit": 0.537,
-    "share_called": 0.549
+    "share_called": 0.548
    },
    {
     "h": 3,
     "model": "ses",
-    "n": 10019,
-    "mae_pct": 3.285,
-    "rmse_pct": 7.575,
+    "n": 10075,
+    "mae_pct": 3.287,
+    "rmse_pct": 7.57,
     "rel_mae": 1.008,
     "rel_rmse": 1.0,
     "direction_hit": 0.581,
@@ -195,20 +195,20 @@
    {
     "h": 3,
     "model": "gbm",
-    "n": 10019,
-    "mae_pct": 3.974,
-    "rmse_pct": 7.696,
-    "rel_mae": 1.22,
-    "rel_rmse": 1.016,
+    "n": 10075,
+    "mae_pct": 3.975,
+    "rmse_pct": 7.698,
+    "rel_mae": 1.219,
+    "rel_rmse": 1.017,
     "direction_hit": 0.55,
-    "share_called": 0.709
+    "share_called": 0.707
    },
    {
     "h": 3,
     "model": "gbm_median",
-    "n": 10019,
-    "mae_pct": 3.312,
-    "rmse_pct": 7.555,
+    "n": 10075,
+    "mae_pct": 3.313,
+    "rmse_pct": 7.55,
     "rel_mae": 1.016,
     "rel_rmse": 0.997,
     "direction_hit": 0.54,
@@ -217,9 +217,9 @@
    {
     "h": 4,
     "model": "naive",
-    "n": 9906,
-    "mae_pct": 3.874,
-    "rmse_pct": 8.69,
+    "n": 9962,
+    "mae_pct": 3.873,
+    "rmse_pct": 8.682,
     "rel_mae": 1.0,
     "rel_rmse": 1.0,
     "direction_hit": null,
@@ -228,187 +228,187 @@
    {
     "h": 4,
     "model": "drift",
-    "n": 9906,
-    "mae_pct": 4.367,
-    "rmse_pct": 9.025,
+    "n": 9962,
+    "mae_pct": 4.366,
+    "rmse_pct": 9.018,
     "rel_mae": 1.127,
     "rel_rmse": 1.039,
     "direction_hit": 0.488,
-    "share_called": 0.621
+    "share_called": 0.62
    },
    {
     "h": 4,
     "model": "seasonal",
-    "n": 9906,
-    "mae_pct": 6.306,
-    "rmse_pct": 11.854,
-    "rel_mae": 1.628,
+    "n": 9962,
+    "mae_pct": 6.297,
+    "rmse_pct": 11.839,
+    "rel_mae": 1.626,
     "rel_rmse": 1.364,
-    "direction_hit": 0.544,
-    "share_called": 0.604
+    "direction_hit": 0.545,
+    "share_called": 0.603
    },
    {
     "h": 4,
     "model": "ses",
-    "n": 9906,
+    "n": 9962,
     "mae_pct": 3.895,
-    "rmse_pct": 8.693,
+    "rmse_pct": 8.685,
     "rel_mae": 1.006,
     "rel_rmse": 1.0,
-    "direction_hit": 0.576,
-    "share_called": 0.059
+    "direction_hit": 0.574,
+    "share_called": 0.058
    },
    {
     "h": 4,
     "model": "gbm",
-    "n": 9906,
-    "mae_pct": 4.768,
+    "n": 9962,
+    "mae_pct": 4.766,
     "rmse_pct": 8.888,
     "rel_mae": 1.231,
-    "rel_rmse": 1.023,
+    "rel_rmse": 1.024,
     "direction_hit": 0.562,
-    "share_called": 0.784
+    "share_called": 0.783
    },
    {
     "h": 4,
     "model": "gbm_median",
-    "n": 9906,
-    "mae_pct": 4.024,
-    "rmse_pct": 8.737,
+    "n": 9962,
+    "mae_pct": 4.022,
+    "rmse_pct": 8.729,
     "rel_mae": 1.039,
     "rel_rmse": 1.005,
     "direction_hit": 0.529,
-    "share_called": 0.265
+    "share_called": 0.263
    }
   ],
   "intervals": [
    {
     "h": 1,
     "method": "empirical",
-    "n": 10257,
+    "n": 10313,
     "coverage": 0.854,
-    "mean_width_pct": 5.631,
-    "interval_score_pct": 11.799
+    "mean_width_pct": 5.625,
+    "interval_score_pct": 11.818
    },
    {
     "h": 1,
     "method": "gbm_q",
-    "n": 10257,
-    "coverage": 0.806,
+    "n": 10313,
+    "coverage": 0.805,
     "mean_width_pct": 5.57,
-    "interval_score_pct": 11.622
+    "interval_score_pct": 11.641
    },
    {
     "h": 1,
     "method": "gbm_cqr",
-    "n": 10257,
-    "coverage": 0.796,
+    "n": 10313,
+    "coverage": 0.794,
     "mean_width_pct": 5.707,
-    "interval_score_pct": 11.618
+    "interval_score_pct": 11.638
    },
    {
     "h": 1,
     "method": "gbm_cqr_item",
-    "n": 10257,
-    "coverage": 0.789,
-    "mean_width_pct": 6.419,
-    "interval_score_pct": 11.843
+    "n": 10313,
+    "coverage": 0.787,
+    "mean_width_pct": 6.42,
+    "interval_score_pct": 11.864
    },
    {
     "h": 2,
     "method": "empirical",
-    "n": 10136,
-    "coverage": 0.835,
-    "mean_width_pct": 9.232,
+    "n": 10192,
+    "coverage": 0.834,
+    "mean_width_pct": 9.224,
+    "interval_score_pct": 17.415
+   },
+   {
+    "h": 2,
+    "method": "gbm_q",
+    "n": 10192,
+    "coverage": 0.792,
+    "mean_width_pct": 8.304,
+    "interval_score_pct": 16.872
+   },
+   {
+    "h": 2,
+    "method": "gbm_cqr",
+    "n": 10192,
+    "coverage": 0.803,
+    "mean_width_pct": 8.76,
+    "interval_score_pct": 16.88
+   },
+   {
+    "h": 2,
+    "method": "gbm_cqr_item",
+    "n": 10192,
+    "coverage": 0.792,
+    "mean_width_pct": 10.127,
     "interval_score_pct": 17.421
    },
    {
-    "h": 2,
-    "method": "gbm_q",
-    "n": 10136,
-    "coverage": 0.793,
-    "mean_width_pct": 8.301,
-    "interval_score_pct": 16.87
-   },
-   {
-    "h": 2,
-    "method": "gbm_cqr",
-    "n": 10136,
-    "coverage": 0.804,
-    "mean_width_pct": 8.761,
-    "interval_score_pct": 16.879
-   },
-   {
-    "h": 2,
-    "method": "gbm_cqr_item",
-    "n": 10136,
-    "coverage": 0.793,
-    "mean_width_pct": 10.124,
-    "interval_score_pct": 17.425
-   },
-   {
     "h": 3,
     "method": "empirical",
-    "n": 10019,
-    "coverage": 0.822,
-    "mean_width_pct": 12.199,
-    "interval_score_pct": 21.903
+    "n": 10075,
+    "coverage": 0.821,
+    "mean_width_pct": 12.192,
+    "interval_score_pct": 21.912
    },
    {
     "h": 3,
     "method": "gbm_q",
-    "n": 10019,
-    "coverage": 0.768,
-    "mean_width_pct": 10.427,
-    "interval_score_pct": 21.283
+    "n": 10075,
+    "coverage": 0.767,
+    "mean_width_pct": 10.428,
+    "interval_score_pct": 21.299
    },
    {
     "h": 3,
     "method": "gbm_cqr",
-    "n": 10019,
-    "coverage": 0.808,
-    "mean_width_pct": 11.491,
-    "interval_score_pct": 21.239
+    "n": 10075,
+    "coverage": 0.807,
+    "mean_width_pct": 11.486,
+    "interval_score_pct": 21.255
    },
    {
     "h": 3,
     "method": "gbm_cqr_item",
-    "n": 10019,
-    "coverage": 0.795,
-    "mean_width_pct": 13.421,
-    "interval_score_pct": 22.235
+    "n": 10075,
+    "coverage": 0.794,
+    "mean_width_pct": 13.423,
+    "interval_score_pct": 22.246
    },
    {
     "h": 4,
     "method": "empirical",
-    "n": 9906,
+    "n": 9962,
     "coverage": 0.818,
-    "mean_width_pct": 14.651,
-    "interval_score_pct": 25.356
+    "mean_width_pct": 14.642,
+    "interval_score_pct": 25.357
    },
    {
     "h": 4,
     "method": "gbm_q",
-    "n": 9906,
+    "n": 9962,
     "coverage": 0.744,
-    "mean_width_pct": 11.895,
-    "interval_score_pct": 24.77
+    "mean_width_pct": 11.89,
+    "interval_score_pct": 24.767
    },
    {
     "h": 4,
     "method": "gbm_cqr",
-    "n": 9906,
-    "coverage": 0.81,
-    "mean_width_pct": 14.159,
-    "interval_score_pct": 24.484
+    "n": 9962,
+    "coverage": 0.809,
+    "mean_width_pct": 14.143,
+    "interval_score_pct": 24.483
    },
    {
     "h": 4,
     "method": "gbm_cqr_item",
-    "n": 9906,
-    "coverage": 0.79,
-    "mean_width_pct": 16.275,
-    "interval_score_pct": 25.976
+    "n": 9962,
+    "coverage": 0.789,
+    "mean_width_pct": 16.266,
+    "interval_score_pct": 25.984
    }
   ]
  },
@@ -423,38 +423,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 67.45,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 67.5,
      "hi": 67.5,
-     "lo_pct": -0.07,
+     "lo_pct": 0.0,
      "hi_pct": 0.0,
      "backtest_coverage": 0.82
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 65.34,
-     "hi": 67.81,
-     "lo_pct": -3.2,
-     "hi_pct": 0.46,
-     "backtest_coverage": 0.8
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 65.96,
+     "hi": 67.64,
+     "lo_pct": -2.28,
+     "hi_pct": 0.21,
+     "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 62.84,
-     "hi": 67.91,
-     "lo_pct": -6.9,
-     "hi_pct": 0.6,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 64.29,
+     "hi": 67.69,
+     "lo_pct": -4.75,
+     "hi_pct": 0.28,
      "backtest_coverage": 0.78
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 63.83,
-     "hi": 72.88,
-     "lo_pct": -5.44,
-     "hi_pct": 7.98,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 64.09,
+     "hi": 69.22,
+     "lo_pct": -5.05,
+     "hi_pct": 2.54,
      "backtest_coverage": 0.77
     }
    ]
@@ -469,38 +469,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 48.05,
-     "hi": 49.76,
-     "lo_pct": -1.94,
-     "hi_pct": 1.55,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 48.16,
+     "hi": 49.66,
+     "lo_pct": -1.72,
+     "hi_pct": 1.34,
      "backtest_coverage": 0.83
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 47.68,
-     "hi": 50.25,
-     "lo_pct": -2.69,
-     "hi_pct": 2.56,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 47.71,
+     "hi": 50.46,
+     "lo_pct": -2.64,
+     "hi_pct": 2.97,
      "backtest_coverage": 0.78
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 47.45,
-     "hi": 50.5,
-     "lo_pct": -3.17,
-     "hi_pct": 3.07,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 47.49,
+     "hi": 50.46,
+     "lo_pct": -3.09,
+     "hi_pct": 2.97,
      "backtest_coverage": 0.77
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 47.46,
-     "hi": 50.86,
-     "lo_pct": -3.15,
-     "hi_pct": 3.8,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 47.48,
+     "hi": 51.33,
+     "lo_pct": -3.11,
+     "hi_pct": 4.75,
      "backtest_coverage": 0.75
     }
    ]
@@ -511,42 +511,42 @@
    "name_bn": "আটা (প্যাকেট)",
    "unit": "kg",
    "category": "Flour",
-   "price_now": 67.5,
+   "price_now": 65.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 67.49,
-     "hi": 67.66,
-     "lo_pct": -0.01,
-     "hi_pct": 0.24,
-     "backtest_coverage": 0.8
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 64.33,
+     "hi": 66.08,
+     "lo_pct": -1.03,
+     "hi_pct": 1.66,
+     "backtest_coverage": 0.79
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 66.31,
-     "hi": 69.16,
-     "lo_pct": -1.76,
-     "hi_pct": 2.46,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 63.61,
+     "hi": 67.55,
+     "lo_pct": -2.13,
+     "hi_pct": 3.92,
      "backtest_coverage": 0.76
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 65.87,
-     "hi": 69.59,
-     "lo_pct": -2.41,
-     "hi_pct": 3.1,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 63.03,
+     "hi": 67.66,
+     "lo_pct": -3.04,
+     "hi_pct": 4.1,
      "backtest_coverage": 0.73
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 65.89,
-     "hi": 70.77,
-     "lo_pct": -2.39,
-     "hi_pct": 4.84,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 63.19,
+     "hi": 69.84,
+     "lo_pct": -2.79,
+     "hi_pct": 7.45,
      "backtest_coverage": 0.72
     }
    ]
@@ -561,38 +561,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 253.66,
-     "hi": 268.1,
-     "lo_pct": -2.44,
-     "hi_pct": 3.11,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 253.43,
+     "hi": 266.42,
+     "lo_pct": -2.53,
+     "hi_pct": 2.47,
      "backtest_coverage": 0.87
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 248.45,
-     "hi": 268.42,
-     "lo_pct": -4.44,
-     "hi_pct": 3.24,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 250.65,
+     "hi": 269.23,
+     "lo_pct": -3.6,
+     "hi_pct": 3.55,
      "backtest_coverage": 0.85
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 245.27,
-     "hi": 275.16,
-     "lo_pct": -5.66,
-     "hi_pct": 5.83,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 246.32,
+     "hi": 268.44,
+     "lo_pct": -5.26,
+     "hi_pct": 3.25,
      "backtest_coverage": 0.82
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 244.09,
-     "hi": 272.61,
-     "lo_pct": -6.12,
-     "hi_pct": 4.85,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 243.86,
+     "hi": 269.89,
+     "lo_pct": -6.21,
+     "hi_pct": 3.8,
      "backtest_coverage": 0.82
     }
    ]
@@ -607,38 +607,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 825.0,
-     "hi": 826.31,
+     "hi": 827.82,
      "lo_pct": 0.0,
-     "hi_pct": 0.16,
+     "hi_pct": 0.34,
      "backtest_coverage": 0.82
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 824.42,
-     "hi": 827.64,
-     "lo_pct": -0.07,
-     "hi_pct": 0.32,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 822.97,
+     "hi": 829.01,
+     "lo_pct": -0.25,
+     "hi_pct": 0.49,
      "backtest_coverage": 0.83
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 824.71,
-     "hi": 829.06,
-     "lo_pct": -0.04,
-     "hi_pct": 0.49,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 823.09,
+     "hi": 831.87,
+     "lo_pct": -0.23,
+     "hi_pct": 0.83,
      "backtest_coverage": 0.87
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 823.46,
-     "hi": 832.43,
-     "lo_pct": -0.19,
-     "hi_pct": 0.9,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 822.31,
+     "hi": 836.17,
+     "lo_pct": -0.33,
+     "hi_pct": 1.35,
      "backtest_coverage": 0.87
     }
    ]
@@ -653,38 +653,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 5249.31,
-     "hi": 5379.42,
-     "lo_pct": -0.96,
-     "hi_pct": 1.5,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 5239.36,
+     "hi": 5340.13,
+     "lo_pct": -1.14,
+     "hi_pct": 0.76,
      "backtest_coverage": 0.85
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 5215.33,
-     "hi": 5375.11,
-     "lo_pct": -1.6,
-     "hi_pct": 1.42,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 5223.81,
+     "hi": 5421.52,
+     "lo_pct": -1.44,
+     "hi_pct": 2.29,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 5205.39,
-     "hi": 5411.54,
-     "lo_pct": -1.79,
-     "hi_pct": 2.1,
-     "backtest_coverage": 0.8
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 5212.23,
+     "hi": 5490.51,
+     "lo_pct": -1.66,
+     "hi_pct": 3.59,
+     "backtest_coverage": 0.79
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 5226.01,
-     "hi": 5462.77,
-     "lo_pct": -1.4,
-     "hi_pct": 3.07,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 5219.11,
+     "hi": 5509.77,
+     "lo_pct": -1.53,
+     "hi_pct": 3.96,
      "backtest_coverage": 0.83
     }
    ]
@@ -695,42 +695,42 @@
    "name_bn": "মুরগী(ব্রয়লার)",
    "unit": "kg",
    "category": "Fish & meat",
-   "price_now": 172.5,
+   "price_now": 170.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 167.52,
-     "hi": 179.73,
-     "lo_pct": -2.89,
-     "hi_pct": 4.19,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 164.07,
+     "hi": 177.29,
+     "lo_pct": -3.49,
+     "hi_pct": 4.29,
      "backtest_coverage": 0.76
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 165.4,
-     "hi": 182.25,
-     "lo_pct": -4.12,
-     "hi_pct": 5.65,
-     "backtest_coverage": 0.77
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 164.58,
+     "hi": 180.0,
+     "lo_pct": -3.19,
+     "hi_pct": 5.88,
+     "backtest_coverage": 0.76
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 165.08,
-     "hi": 186.06,
-     "lo_pct": -4.3,
-     "hi_pct": 7.86,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 162.28,
+     "hi": 183.79,
+     "lo_pct": -4.54,
+     "hi_pct": 8.11,
      "backtest_coverage": 0.8
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 165.07,
-     "hi": 184.98,
-     "lo_pct": -4.31,
-     "hi_pct": 7.24,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 161.46,
+     "hi": 184.75,
+     "lo_pct": -5.03,
+     "hi_pct": 8.68,
      "backtest_coverage": 0.81
     }
    ]
@@ -741,43 +741,43 @@
    "name_bn": "মুরগী (দেশী)",
    "unit": "kg",
    "category": "Fish & meat",
-   "price_now": 675.0,
+   "price_now": 650.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 656.16,
-     "hi": 675.0,
-     "lo_pct": -2.79,
-     "hi_pct": 0.0,
-     "backtest_coverage": 0.84
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 643.32,
+     "hi": 655.27,
+     "lo_pct": -1.03,
+     "hi_pct": 0.81,
+     "backtest_coverage": 0.83
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 666.87,
-     "hi": 684.78,
-     "lo_pct": -1.2,
-     "hi_pct": 1.45,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 636.22,
+     "hi": 655.74,
+     "lo_pct": -2.12,
+     "hi_pct": 0.88,
      "backtest_coverage": 0.82
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 656.81,
-     "hi": 699.07,
-     "lo_pct": -2.69,
-     "hi_pct": 3.57,
-     "backtest_coverage": 0.84
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 636.72,
+     "hi": 659.52,
+     "lo_pct": -2.04,
+     "hi_pct": 1.46,
+     "backtest_coverage": 0.83
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 662.61,
-     "hi": 705.63,
-     "lo_pct": -1.84,
-     "hi_pct": 4.54,
-     "backtest_coverage": 0.86
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 628.73,
+     "hi": 662.08,
+     "lo_pct": -3.27,
+     "hi_pct": 1.86,
+     "backtest_coverage": 0.85
     }
    ]
   },
@@ -791,38 +791,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 112.36,
-     "hi": 117.91,
-     "lo_pct": -2.3,
-     "hi_pct": 2.53,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 113.52,
+     "hi": 116.6,
+     "lo_pct": -1.29,
+     "hi_pct": 1.4,
      "backtest_coverage": 0.8
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 111.0,
-     "hi": 118.76,
-     "lo_pct": -3.48,
-     "hi_pct": 3.27,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 111.88,
+     "hi": 119.01,
+     "lo_pct": -2.71,
+     "hi_pct": 3.48,
      "backtest_coverage": 0.82
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 110.14,
-     "hi": 120.45,
-     "lo_pct": -4.23,
-     "hi_pct": 4.74,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 109.56,
+     "hi": 120.25,
+     "lo_pct": -4.73,
+     "hi_pct": 4.57,
      "backtest_coverage": 0.78
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 109.09,
-     "hi": 121.48,
-     "lo_pct": -5.14,
-     "hi_pct": 5.64,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 108.64,
+     "hi": 121.1,
+     "lo_pct": -5.53,
+     "hi_pct": 5.31,
      "backtest_coverage": 0.75
     }
    ]
@@ -837,38 +837,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 392.32,
-     "hi": 417.69,
-     "lo_pct": -5.47,
-     "hi_pct": 0.65,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 396.78,
+     "hi": 419.58,
+     "lo_pct": -4.39,
+     "hi_pct": 1.1,
      "backtest_coverage": 0.84
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 382.97,
-     "hi": 422.45,
-     "lo_pct": -7.72,
-     "hi_pct": 1.79,
-     "backtest_coverage": 0.81
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 387.81,
+     "hi": 415.81,
+     "lo_pct": -6.55,
+     "hi_pct": 0.19,
+     "backtest_coverage": 0.82
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 373.86,
-     "hi": 428.7,
-     "lo_pct": -9.91,
-     "hi_pct": 3.3,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 371.87,
+     "hi": 431.9,
+     "lo_pct": -10.39,
+     "hi_pct": 4.07,
      "backtest_coverage": 0.81
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 344.48,
-     "hi": 430.05,
-     "lo_pct": -16.99,
-     "hi_pct": 3.63,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 352.35,
+     "hi": 431.42,
+     "lo_pct": -15.1,
+     "hi_pct": 3.96,
      "backtest_coverage": 0.82
     }
    ]
@@ -883,38 +883,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 348.83,
-     "hi": 351.98,
-     "lo_pct": -0.34,
-     "hi_pct": 0.57,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 348.53,
+     "hi": 354.01,
+     "lo_pct": -0.42,
+     "hi_pct": 1.15,
      "backtest_coverage": 0.84
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 341.01,
-     "hi": 364.27,
-     "lo_pct": -2.57,
-     "hi_pct": 4.08,
-     "backtest_coverage": 0.81
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 342.08,
+     "hi": 361.72,
+     "lo_pct": -2.26,
+     "hi_pct": 3.35,
+     "backtest_coverage": 0.82
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 332.3,
-     "hi": 367.51,
-     "lo_pct": -5.06,
-     "hi_pct": 5.0,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 331.86,
+     "hi": 371.28,
+     "lo_pct": -5.18,
+     "hi_pct": 6.08,
      "backtest_coverage": 0.79
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 325.71,
-     "hi": 372.38,
-     "lo_pct": -6.94,
-     "hi_pct": 6.39,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 326.27,
+     "hi": 368.55,
+     "lo_pct": -6.78,
+     "hi_pct": 5.3,
      "backtest_coverage": 0.82
     }
    ]
@@ -925,43 +925,43 @@
    "name_bn": "দারুচিনি",
    "unit": "kg",
    "category": "Spices",
-   "price_now": 625.0,
+   "price_now": 600.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 610.78,
-     "hi": 638.25,
-     "lo_pct": -2.27,
-     "hi_pct": 2.12,
-     "backtest_coverage": 0.81
-    },
-    {
-     "h": 2,
      "target_date": "2026-12-17T00:00:00.000",
-     "lo": 605.77,
-     "hi": 634.4,
-     "lo_pct": -3.08,
-     "hi_pct": 1.5,
+     "lo": 583.69,
+     "hi": 614.43,
+     "lo_pct": -2.72,
+     "hi_pct": 2.4,
      "backtest_coverage": 0.8
     },
     {
-     "h": 3,
+     "h": 2,
      "target_date": "2026-12-24T00:00:00.000",
-     "lo": 603.43,
-     "hi": 642.05,
-     "lo_pct": -3.45,
-     "hi_pct": 2.73,
+     "lo": 581.16,
+     "hi": 612.88,
+     "lo_pct": -3.14,
+     "hi_pct": 2.15,
      "backtest_coverage": 0.81
     },
     {
-     "h": 4,
+     "h": 3,
      "target_date": "2026-12-31T00:00:00.000",
-     "lo": 600.92,
-     "hi": 638.93,
-     "lo_pct": -3.85,
-     "hi_pct": 2.23,
-     "backtest_coverage": 0.82
+     "lo": 580.05,
+     "hi": 631.69,
+     "lo_pct": -3.33,
+     "hi_pct": 5.28,
+     "backtest_coverage": 0.8
+    },
+    {
+     "h": 4,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 575.33,
+     "hi": 629.95,
+     "lo_pct": -4.11,
+     "hi_pct": 4.99,
+     "backtest_coverage": 0.81
     }
    ]
   },
@@ -971,42 +971,42 @@
    "name_bn": "লবঙ্গ",
    "unit": "kg",
    "category": "Spices",
-   "price_now": 1700.0,
+   "price_now": 1800.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 1668.36,
-     "hi": 1730.52,
-     "lo_pct": -1.86,
-     "hi_pct": 1.8,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 1748.57,
+     "hi": 1851.55,
+     "lo_pct": -2.86,
+     "hi_pct": 2.86,
      "backtest_coverage": 0.79
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 1647.52,
-     "hi": 1762.42,
-     "lo_pct": -3.09,
-     "hi_pct": 3.67,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 1726.63,
+     "hi": 1885.98,
+     "lo_pct": -4.08,
+     "hi_pct": 4.78,
      "backtest_coverage": 0.8
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 1621.84,
-     "hi": 1810.82,
-     "lo_pct": -4.6,
-     "hi_pct": 6.52,
-     "backtest_coverage": 0.8
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 1702.32,
+     "hi": 1919.48,
+     "lo_pct": -5.43,
+     "hi_pct": 6.64,
+     "backtest_coverage": 0.79
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 1618.4,
-     "hi": 1788.78,
-     "lo_pct": -4.8,
-     "hi_pct": 5.22,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 1685.88,
+     "hi": 1920.24,
+     "lo_pct": -6.34,
+     "hi_pct": 6.68,
      "backtest_coverage": 0.85
     }
    ]
@@ -1021,38 +1021,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 223.09,
-     "hi": 226.61,
-     "lo_pct": -0.85,
-     "hi_pct": 0.72,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 224.79,
+     "hi": 227.59,
+     "lo_pct": -0.09,
+     "hi_pct": 1.15,
      "backtest_coverage": 0.82
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 224.69,
-     "hi": 228.19,
-     "lo_pct": -0.14,
-     "hi_pct": 1.42,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 224.13,
+     "hi": 230.8,
+     "lo_pct": -0.39,
+     "hi_pct": 2.58,
      "backtest_coverage": 0.83
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 223.42,
-     "hi": 230.67,
-     "lo_pct": -0.7,
-     "hi_pct": 2.52,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 223.59,
+     "hi": 233.31,
+     "lo_pct": -0.62,
+     "hi_pct": 3.69,
      "backtest_coverage": 0.83
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 223.9,
-     "hi": 229.42,
-     "lo_pct": -0.49,
-     "hi_pct": 1.96,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 223.09,
+     "hi": 231.92,
+     "lo_pct": -0.85,
+     "hi_pct": 3.08,
      "backtest_coverage": 0.84
     }
    ]
@@ -1063,42 +1063,42 @@
    "name_bn": "জিরা",
    "unit": "kg",
    "category": "Spices",
-   "price_now": 650.0,
+   "price_now": 700.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 640.04,
-     "hi": 660.81,
-     "lo_pct": -1.53,
-     "hi_pct": 1.66,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 686.11,
+     "hi": 723.88,
+     "lo_pct": -1.98,
+     "hi_pct": 3.41,
      "backtest_coverage": 0.78
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 633.25,
-     "hi": 670.0,
-     "lo_pct": -2.58,
-     "hi_pct": 3.08,
-     "backtest_coverage": 0.73
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 679.38,
+     "hi": 733.78,
+     "lo_pct": -2.95,
+     "hi_pct": 4.83,
+     "backtest_coverage": 0.72
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 629.45,
-     "hi": 672.53,
-     "lo_pct": -3.16,
-     "hi_pct": 3.47,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 673.76,
+     "hi": 731.7,
+     "lo_pct": -3.75,
+     "hi_pct": 4.53,
      "backtest_coverage": 0.71
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 625.62,
-     "hi": 673.37,
-     "lo_pct": -3.75,
-     "hi_pct": 3.59,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 660.98,
+     "hi": 741.63,
+     "lo_pct": -5.57,
+     "hi_pct": 5.95,
      "backtest_coverage": 0.71
     }
    ]
@@ -1113,38 +1113,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 450.0,
-     "hi": 451.04,
+     "hi": 450.31,
      "lo_pct": 0.0,
-     "hi_pct": 0.23,
+     "hi_pct": 0.07,
      "backtest_coverage": 0.73
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 445.8,
-     "hi": 457.83,
-     "lo_pct": -0.93,
-     "hi_pct": 1.74,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 445.98,
+     "hi": 463.7,
+     "lo_pct": -0.89,
+     "hi_pct": 3.04,
      "backtest_coverage": 0.82
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 424.88,
-     "hi": 467.45,
-     "lo_pct": -5.58,
-     "hi_pct": 3.88,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 439.76,
+     "hi": 482.68,
+     "lo_pct": -2.28,
+     "hi_pct": 7.26,
      "backtest_coverage": 0.8
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 420.0,
-     "hi": 484.69,
-     "lo_pct": -6.67,
-     "hi_pct": 7.71,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 428.96,
+     "hi": 478.61,
+     "lo_pct": -4.67,
+     "hi_pct": 6.36,
      "backtest_coverage": 0.8
     }
    ]
@@ -1155,42 +1155,42 @@
    "name_bn": "ডিম (ফার্ম)",
    "unit": "hali (4 pcs)",
    "category": "Eggs & dairy",
-   "price_now": 45.5,
+   "price_now": 46.5,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 43.86,
-     "hi": 47.34,
-     "lo_pct": -3.6,
-     "hi_pct": 4.04,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 44.74,
+     "hi": 48.37,
+     "lo_pct": -3.79,
+     "hi_pct": 4.02,
      "backtest_coverage": 0.77
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 43.08,
-     "hi": 48.82,
-     "lo_pct": -5.33,
-     "hi_pct": 7.3,
-     "backtest_coverage": 0.8
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 43.86,
+     "hi": 49.59,
+     "lo_pct": -5.67,
+     "hi_pct": 6.65,
+     "backtest_coverage": 0.79
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 42.04,
-     "hi": 49.27,
-     "lo_pct": -7.61,
-     "hi_pct": 8.3,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 42.75,
+     "hi": 50.18,
+     "lo_pct": -8.06,
+     "hi_pct": 7.91,
      "backtest_coverage": 0.76
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 41.64,
-     "hi": 49.14,
-     "lo_pct": -8.48,
-     "hi_pct": 8.0,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 41.91,
+     "hi": 49.65,
+     "lo_pct": -9.88,
+     "hi_pct": 6.77,
      "backtest_coverage": 0.77
     }
    ]
@@ -1201,43 +1201,43 @@
    "name_bn": "রসুন (আমদানি)",
    "unit": "kg",
    "category": "Vegetables",
-   "price_now": 180.0,
+   "price_now": 160.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 170.41,
-     "hi": 189.82,
-     "lo_pct": -5.33,
-     "hi_pct": 5.46,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 152.06,
+     "hi": 175.26,
+     "lo_pct": -4.97,
+     "hi_pct": 9.54,
      "backtest_coverage": 0.79
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 166.75,
-     "hi": 192.65,
-     "lo_pct": -7.36,
-     "hi_pct": 7.03,
-     "backtest_coverage": 0.78
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 148.89,
+     "hi": 178.26,
+     "lo_pct": -6.95,
+     "hi_pct": 11.41,
+     "backtest_coverage": 0.77
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 162.61,
-     "hi": 196.81,
-     "lo_pct": -9.66,
-     "hi_pct": 9.34,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 142.75,
+     "hi": 180.04,
+     "lo_pct": -10.78,
+     "hi_pct": 12.53,
      "backtest_coverage": 0.77
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 160.02,
-     "hi": 203.57,
-     "lo_pct": -11.1,
-     "hi_pct": 13.09,
-     "backtest_coverage": 0.82
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 144.14,
+     "hi": 189.77,
+     "lo_pct": -9.92,
+     "hi_pct": 18.61,
+     "backtest_coverage": 0.81
     }
    ]
   },
@@ -1247,43 +1247,43 @@
    "name_bn": "রসুন (দেশী)",
    "unit": "kg",
    "category": "Vegetables",
-   "price_now": 120.0,
+   "price_now": 140.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 108.96,
-     "hi": 125.75,
-     "lo_pct": -9.2,
-     "hi_pct": 4.8,
-     "backtest_coverage": 0.81
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 123.48,
+     "hi": 149.29,
+     "lo_pct": -11.8,
+     "hi_pct": 6.63,
+     "backtest_coverage": 0.8
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 108.6,
-     "hi": 129.36,
-     "lo_pct": -9.5,
-     "hi_pct": 7.8,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 123.37,
+     "hi": 150.68,
+     "lo_pct": -11.88,
+     "hi_pct": 7.63,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 107.83,
-     "hi": 129.71,
-     "lo_pct": -10.14,
-     "hi_pct": 8.09,
-     "backtest_coverage": 0.81
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 122.09,
+     "hi": 157.02,
+     "lo_pct": -12.79,
+     "hi_pct": 12.15,
+     "backtest_coverage": 0.8
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 103.88,
-     "hi": 128.9,
-     "lo_pct": -13.43,
-     "hi_pct": 7.41,
-     "backtest_coverage": 0.81
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 119.06,
+     "hi": 149.53,
+     "lo_pct": -14.96,
+     "hi_pct": 6.81,
+     "backtest_coverage": 0.8
     }
    ]
   },
@@ -1297,38 +1297,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 144.28,
-     "hi": 158.88,
-     "lo_pct": -3.82,
-     "hi_pct": 5.92,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 144.04,
+     "hi": 159.2,
+     "lo_pct": -3.98,
+     "hi_pct": 6.13,
      "backtest_coverage": 0.73
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 135.14,
-     "hi": 163.4,
-     "lo_pct": -9.91,
-     "hi_pct": 8.93,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 138.02,
+     "hi": 167.19,
+     "lo_pct": -7.99,
+     "hi_pct": 11.46,
      "backtest_coverage": 0.72
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 136.4,
-     "hi": 167.25,
-     "lo_pct": -9.07,
-     "hi_pct": 11.5,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 135.52,
+     "hi": 170.58,
+     "lo_pct": -9.65,
+     "hi_pct": 13.72,
      "backtest_coverage": 0.73
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 131.7,
-     "hi": 172.06,
-     "lo_pct": -12.2,
-     "hi_pct": 14.71,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 134.35,
+     "hi": 172.43,
+     "lo_pct": -10.43,
+     "hi_pct": 14.95,
      "backtest_coverage": 0.73
     }
    ]
@@ -1343,38 +1343,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 117.2,
-     "hi": 134.39,
-     "lo_pct": -6.24,
-     "hi_pct": 7.51,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 118.73,
+     "hi": 135.67,
+     "lo_pct": -5.02,
+     "hi_pct": 8.54,
      "backtest_coverage": 0.81
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 114.86,
-     "hi": 137.24,
-     "lo_pct": -8.11,
-     "hi_pct": 9.79,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 115.71,
+     "hi": 140.23,
+     "lo_pct": -7.43,
+     "hi_pct": 12.18,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 111.15,
-     "hi": 140.09,
-     "lo_pct": -11.08,
-     "hi_pct": 12.07,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 110.44,
+     "hi": 139.27,
+     "lo_pct": -11.65,
+     "hi_pct": 11.41,
      "backtest_coverage": 0.81
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 113.53,
-     "hi": 144.54,
-     "lo_pct": -9.17,
-     "hi_pct": 15.63,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 115.06,
+     "hi": 141.89,
+     "lo_pct": -7.95,
+     "hi_pct": 13.52,
      "backtest_coverage": 0.78
     }
    ]
@@ -1385,43 +1385,43 @@
    "name_bn": "ইলিশ",
    "unit": "kg",
    "category": "Fish & meat",
-   "price_now": 1400.0,
+   "price_now": 1600.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 1264.18,
-     "hi": 1436.12,
-     "lo_pct": -9.7,
-     "hi_pct": 2.58,
-     "backtest_coverage": 0.85
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 1437.02,
+     "hi": 1705.48,
+     "lo_pct": -10.19,
+     "hi_pct": 6.59,
+     "backtest_coverage": 0.84
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 1294.7,
-     "hi": 1469.75,
-     "lo_pct": -7.52,
-     "hi_pct": 4.98,
-     "backtest_coverage": 0.8
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 1391.06,
+     "hi": 1736.5,
+     "lo_pct": -13.06,
+     "hi_pct": 8.53,
+     "backtest_coverage": 0.79
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 1253.01,
-     "hi": 1524.69,
-     "lo_pct": -10.5,
-     "hi_pct": 8.91,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 1317.99,
+     "hi": 1788.89,
+     "lo_pct": -17.63,
+     "hi_pct": 11.81,
      "backtest_coverage": 0.73
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 1199.42,
-     "hi": 1505.09,
-     "lo_pct": -14.33,
-     "hi_pct": 7.51,
-     "backtest_coverage": 0.76
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 1337.84,
+     "hi": 1710.46,
+     "lo_pct": -16.38,
+     "hi_pct": 6.9,
+     "backtest_coverage": 0.75
     }
    ]
   },
@@ -1435,38 +1435,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 94.79,
-     "hi": 95.1,
-     "lo_pct": -0.22,
-     "hi_pct": 0.1,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 94.83,
+     "hi": 95.01,
+     "lo_pct": -0.18,
+     "hi_pct": 0.01,
      "backtest_coverage": 0.84
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 93.8,
-     "hi": 95.41,
-     "lo_pct": -1.26,
-     "hi_pct": 0.43,
-     "backtest_coverage": 0.8
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 93.55,
+     "hi": 95.72,
+     "lo_pct": -1.53,
+     "hi_pct": 0.76,
+     "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 92.94,
-     "hi": 95.84,
-     "lo_pct": -2.17,
-     "hi_pct": 0.89,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 92.44,
+     "hi": 95.96,
+     "lo_pct": -2.7,
+     "hi_pct": 1.01,
      "backtest_coverage": 0.8
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 92.34,
-     "hi": 96.05,
-     "lo_pct": -2.8,
-     "hi_pct": 1.11,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 92.26,
+     "hi": 96.02,
+     "lo_pct": -2.89,
+     "hi_pct": 1.08,
      "backtest_coverage": 0.82
     }
    ]
@@ -1481,38 +1481,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 150.73,
-     "hi": 155.24,
-     "lo_pct": -2.76,
-     "hi_pct": 0.16,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 150.64,
+     "hi": 156.02,
+     "lo_pct": -2.82,
+     "hi_pct": 0.65,
      "backtest_coverage": 0.82
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 153.97,
-     "hi": 157.6,
-     "lo_pct": -0.66,
-     "hi_pct": 1.68,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 152.18,
+     "hi": 159.39,
+     "lo_pct": -1.82,
+     "hi_pct": 2.83,
      "backtest_coverage": 0.82
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 151.74,
-     "hi": 158.86,
-     "lo_pct": -2.11,
-     "hi_pct": 2.49,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 152.53,
+     "hi": 160.53,
+     "lo_pct": -1.6,
+     "hi_pct": 3.57,
      "backtest_coverage": 0.81
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 149.39,
-     "hi": 165.14,
-     "lo_pct": -3.62,
-     "hi_pct": 6.54,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 152.38,
+     "hi": 162.64,
+     "lo_pct": -1.69,
+     "hi_pct": 4.93,
      "backtest_coverage": 0.81
     }
    ]
@@ -1527,38 +1527,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 115.92,
-     "hi": 117.6,
-     "lo_pct": -1.34,
-     "hi_pct": 0.08,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 115.76,
+     "hi": 117.52,
+     "lo_pct": -1.48,
+     "hi_pct": 0.02,
      "backtest_coverage": 0.85
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 115.56,
-     "hi": 117.79,
-     "lo_pct": -1.65,
-     "hi_pct": 0.25,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 116.29,
+     "hi": 118.17,
+     "lo_pct": -1.03,
+     "hi_pct": 0.57,
      "backtest_coverage": 0.85
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 115.44,
-     "hi": 119.22,
-     "lo_pct": -1.76,
-     "hi_pct": 1.46,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 114.38,
+     "hi": 117.64,
+     "lo_pct": -2.66,
+     "hi_pct": 0.12,
      "backtest_coverage": 0.85
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 115.16,
-     "hi": 120.95,
-     "lo_pct": -1.99,
-     "hi_pct": 2.94,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 114.69,
+     "hi": 118.33,
+     "lo_pct": -2.39,
+     "hi_pct": 0.7,
      "backtest_coverage": 0.83
     }
    ]
@@ -1573,38 +1573,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 66.69,
-     "hi": 68.86,
-     "lo_pct": -1.19,
-     "hi_pct": 2.02,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 66.55,
+     "hi": 68.64,
+     "lo_pct": -1.41,
+     "hi_pct": 1.69,
      "backtest_coverage": 0.76
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 65.91,
-     "hi": 69.54,
-     "lo_pct": -2.36,
-     "hi_pct": 3.03,
-     "backtest_coverage": 0.73
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 65.9,
+     "hi": 69.96,
+     "lo_pct": -2.37,
+     "hi_pct": 3.64,
+     "backtest_coverage": 0.72
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 66.29,
-     "hi": 69.3,
-     "lo_pct": -1.79,
-     "hi_pct": 2.67,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 65.48,
+     "hi": 69.71,
+     "lo_pct": -3.0,
+     "hi_pct": 3.28,
      "backtest_coverage": 0.74
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 64.67,
-     "hi": 70.16,
-     "lo_pct": -4.19,
-     "hi_pct": 3.95,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 65.6,
+     "hi": 71.08,
+     "lo_pct": -2.81,
+     "hi_pct": 5.3,
      "backtest_coverage": 0.75
     }
    ]
@@ -1619,38 +1619,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 86.51,
-     "hi": 88.64,
-     "lo_pct": -1.13,
-     "hi_pct": 1.3,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 87.01,
+     "hi": 88.37,
+     "lo_pct": -0.55,
+     "hi_pct": 1.0,
      "backtest_coverage": 0.83
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 86.08,
-     "hi": 89.92,
-     "lo_pct": -1.63,
-     "hi_pct": 2.76,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 86.25,
+     "hi": 89.68,
+     "lo_pct": -1.43,
+     "hi_pct": 2.49,
      "backtest_coverage": 0.79
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 85.73,
-     "hi": 90.49,
-     "lo_pct": -2.02,
-     "hi_pct": 3.41,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 85.55,
+     "hi": 90.61,
+     "lo_pct": -2.23,
+     "hi_pct": 3.55,
      "backtest_coverage": 0.77
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 85.09,
-     "hi": 91.55,
-     "lo_pct": -2.75,
-     "hi_pct": 4.63,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 85.06,
+     "hi": 91.62,
+     "lo_pct": -2.78,
+     "hi_pct": 4.71,
      "backtest_coverage": 0.76
     }
    ]
@@ -1665,8 +1665,8 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 899.98,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 899.99,
      "hi": 900.0,
      "lo_pct": 0.0,
      "hi_pct": 0.0,
@@ -1674,29 +1674,29 @@
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 900.45,
-     "hi": 904.32,
-     "lo_pct": 0.05,
-     "hi_pct": 0.48,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 898.34,
+     "hi": 901.79,
+     "lo_pct": -0.18,
+     "hi_pct": 0.2,
      "backtest_coverage": 0.88
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 899.54,
-     "hi": 915.53,
-     "lo_pct": -0.05,
-     "hi_pct": 1.73,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 894.43,
+     "hi": 895.91,
+     "lo_pct": -0.62,
+     "hi_pct": -0.45,
      "backtest_coverage": 0.89
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 894.47,
-     "hi": 905.03,
-     "lo_pct": -0.61,
-     "hi_pct": 0.56,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 869.14,
+     "hi": 911.88,
+     "lo_pct": -3.43,
+     "hi_pct": 1.32,
      "backtest_coverage": 0.88
     }
    ]
@@ -1711,38 +1711,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 925.0,
-     "hi": 925.45,
+     "hi": 925.16,
      "lo_pct": 0.0,
-     "hi_pct": 0.05,
-     "backtest_coverage": 0.78
+     "hi_pct": 0.02,
+     "backtest_coverage": 0.77
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 924.72,
-     "hi": 925.3,
-     "lo_pct": -0.03,
-     "hi_pct": 0.03,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 924.15,
+     "hi": 924.9,
+     "lo_pct": -0.09,
+     "hi_pct": -0.01,
      "backtest_coverage": 0.88
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 923.98,
-     "hi": 926.59,
-     "lo_pct": -0.11,
-     "hi_pct": 0.17,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 922.87,
+     "hi": 926.75,
+     "lo_pct": -0.23,
+     "hi_pct": 0.19,
      "backtest_coverage": 0.88
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 917.64,
-     "hi": 926.15,
-     "lo_pct": -0.8,
-     "hi_pct": 0.12,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 920.61,
+     "hi": 927.16,
+     "lo_pct": -0.47,
+     "hi_pct": 0.23,
      "backtest_coverage": 0.89
     }
    ]
@@ -1757,38 +1757,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 910.0,
-     "hi": 910.0,
+     "hi": 910.48,
      "lo_pct": 0.0,
-     "hi_pct": 0.0,
-     "backtest_coverage": 0.77
+     "hi_pct": 0.05,
+     "backtest_coverage": 0.76
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 910.37,
-     "hi": 910.93,
-     "lo_pct": 0.04,
-     "hi_pct": 0.1,
-     "backtest_coverage": 0.85
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 909.49,
+     "hi": 911.81,
+     "lo_pct": -0.06,
+     "hi_pct": 0.2,
+     "backtest_coverage": 0.84
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 910.37,
-     "hi": 913.68,
-     "lo_pct": 0.04,
-     "hi_pct": 0.4,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 907.56,
+     "hi": 911.92,
+     "lo_pct": -0.27,
+     "hi_pct": 0.21,
      "backtest_coverage": 0.91
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 909.79,
-     "hi": 911.33,
-     "lo_pct": -0.02,
-     "hi_pct": 0.15,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 909.28,
+     "hi": 916.87,
+     "lo_pct": -0.08,
+     "hi_pct": 0.75,
      "backtest_coverage": 0.88
     }
    ]
@@ -1803,38 +1803,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 915.0,
-     "hi": 927.9,
+     "hi": 915.38,
      "lo_pct": 0.0,
-     "hi_pct": 1.41,
+     "hi_pct": 0.04,
      "backtest_coverage": 0.8
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 915.51,
-     "hi": 916.94,
-     "lo_pct": 0.06,
-     "hi_pct": 0.21,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 913.85,
+     "hi": 915.51,
+     "lo_pct": -0.13,
+     "hi_pct": 0.06,
      "backtest_coverage": 0.88
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 912.96,
-     "hi": 920.9,
-     "lo_pct": -0.22,
-     "hi_pct": 0.64,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 912.56,
+     "hi": 916.54,
+     "lo_pct": -0.27,
+     "hi_pct": 0.17,
      "backtest_coverage": 0.89
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 911.23,
-     "hi": 920.9,
-     "lo_pct": -0.41,
-     "hi_pct": 0.64,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 912.72,
+     "hi": 923.69,
+     "lo_pct": -0.25,
+     "hi_pct": 0.95,
      "backtest_coverage": 0.88
     }
    ]
@@ -1849,38 +1849,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 149.94,
-     "hi": 150.0,
-     "lo_pct": -0.04,
-     "hi_pct": 0.0,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 150.0,
+     "hi": 150.1,
+     "lo_pct": 0.0,
+     "hi_pct": 0.06,
      "backtest_coverage": 0.78
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 149.07,
-     "hi": 150.52,
-     "lo_pct": -0.62,
-     "hi_pct": 0.35,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 149.04,
+     "hi": 152.04,
+     "lo_pct": -0.64,
+     "hi_pct": 1.36,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 147.93,
-     "hi": 151.96,
-     "lo_pct": -1.38,
-     "hi_pct": 1.3,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 148.18,
+     "hi": 155.51,
+     "lo_pct": -1.21,
+     "hi_pct": 3.67,
      "backtest_coverage": 0.79
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 148.01,
-     "hi": 156.74,
-     "lo_pct": -1.33,
-     "hi_pct": 4.49,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 147.44,
+     "hi": 155.53,
+     "lo_pct": -1.7,
+     "hi_pct": 3.68,
      "backtest_coverage": 0.79
     }
    ]
@@ -1891,42 +1891,42 @@
    "name_bn": "খাসী",
    "unit": "kg",
    "category": "Fish & meat",
-   "price_now": 1275.0,
+   "price_now": 1250.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 1275.0,
-     "hi": 1276.15,
-     "lo_pct": 0.0,
-     "hi_pct": 0.09,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 1238.98,
+     "hi": 1264.37,
+     "lo_pct": -0.88,
+     "hi_pct": 1.15,
      "backtest_coverage": 0.75
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 1267.59,
-     "hi": 1285.43,
-     "lo_pct": -0.58,
-     "hi_pct": 0.82,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 1229.65,
+     "hi": 1268.46,
+     "lo_pct": -1.63,
+     "hi_pct": 1.48,
      "backtest_coverage": 0.84
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 1239.0,
-     "hi": 1296.31,
-     "lo_pct": -2.82,
-     "hi_pct": 1.67,
-     "backtest_coverage": 0.84
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 1223.0,
+     "hi": 1280.69,
+     "lo_pct": -2.16,
+     "hi_pct": 2.45,
+     "backtest_coverage": 0.83
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 1231.47,
-     "hi": 1293.29,
-     "lo_pct": -3.41,
-     "hi_pct": 1.43,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 1234.37,
+     "hi": 1282.18,
+     "lo_pct": -1.25,
+     "hi_pct": 2.57,
      "backtest_coverage": 0.82
     }
    ]
@@ -1937,42 +1937,42 @@
    "name_bn": "পিঁয়াজ (দেশী)",
    "unit": "kg",
    "category": "Vegetables",
-   "price_now": 52.5,
+   "price_now": 57.5,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 47.58,
-     "hi": 58.52,
-     "lo_pct": -9.37,
-     "hi_pct": 11.46,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 50.37,
+     "hi": 63.45,
+     "lo_pct": -12.4,
+     "hi_pct": 10.34,
      "backtest_coverage": 0.77
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 45.32,
-     "hi": 63.49,
-     "lo_pct": -13.68,
-     "hi_pct": 20.92,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 49.05,
+     "hi": 67.68,
+     "lo_pct": -14.7,
+     "hi_pct": 17.7,
      "backtest_coverage": 0.79
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 45.78,
-     "hi": 60.58,
-     "lo_pct": -12.8,
-     "hi_pct": 15.39,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 46.15,
+     "hi": 68.28,
+     "lo_pct": -19.75,
+     "hi_pct": 18.74,
      "backtest_coverage": 0.74
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 41.03,
-     "hi": 60.46,
-     "lo_pct": -21.85,
-     "hi_pct": 15.16,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 43.59,
+     "hi": 66.74,
+     "lo_pct": -24.19,
+     "hi_pct": 16.06,
      "backtest_coverage": 0.72
     }
    ]
@@ -1983,42 +1983,42 @@
    "name_bn": "পাম অয়েল (লুজ)",
    "unit": "litre",
    "category": "Edible oil",
-   "price_now": 171.5,
+   "price_now": 168.5,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 170.92,
-     "hi": 172.18,
-     "lo_pct": -0.34,
-     "hi_pct": 0.4,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 167.12,
+     "hi": 170.06,
+     "lo_pct": -0.82,
+     "hi_pct": 0.93,
      "backtest_coverage": 0.82
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 170.33,
-     "hi": 173.52,
-     "lo_pct": -0.68,
-     "hi_pct": 1.18,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 165.83,
+     "hi": 171.81,
+     "lo_pct": -1.59,
+     "hi_pct": 1.97,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 169.97,
-     "hi": 173.74,
-     "lo_pct": -0.89,
-     "hi_pct": 1.31,
-     "backtest_coverage": 0.89
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 166.39,
+     "hi": 172.48,
+     "lo_pct": -1.25,
+     "hi_pct": 2.36,
+     "backtest_coverage": 0.88
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 170.38,
-     "hi": 174.34,
-     "lo_pct": -0.65,
-     "hi_pct": 1.66,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 166.72,
+     "hi": 172.47,
+     "lo_pct": -1.05,
+     "hi_pct": 2.36,
      "backtest_coverage": 0.87
     }
    ]
@@ -2033,38 +2033,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 177.63,
-     "hi": 179.11,
-     "lo_pct": -0.21,
-     "hi_pct": 0.62,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 178.06,
+     "hi": 178.61,
+     "lo_pct": 0.03,
+     "hi_pct": 0.35,
      "backtest_coverage": 0.82
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 177.25,
-     "hi": 179.51,
-     "lo_pct": -0.42,
-     "hi_pct": 0.85,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 177.28,
+     "hi": 179.0,
+     "lo_pct": -0.4,
+     "hi_pct": 0.56,
      "backtest_coverage": 0.84
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 177.11,
-     "hi": 179.42,
-     "lo_pct": -0.5,
-     "hi_pct": 0.8,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 176.97,
+     "hi": 179.79,
+     "lo_pct": -0.58,
+     "hi_pct": 1.01,
      "backtest_coverage": 0.93
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 177.69,
-     "hi": 180.33,
-     "lo_pct": -0.17,
-     "hi_pct": 1.31,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 176.77,
+     "hi": 180.58,
+     "lo_pct": -0.69,
+     "hi_pct": 1.45,
      "backtest_coverage": 0.95
     }
    ]
@@ -2079,7 +2079,7 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 37.0,
      "hi": 37.0,
      "lo_pct": 0.0,
@@ -2088,29 +2088,29 @@
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 36.98,
-     "hi": 37.0,
-     "lo_pct": -0.05,
-     "hi_pct": 0.0,
-     "backtest_coverage": 0.77
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 37.0,
+     "hi": 37.04,
+     "lo_pct": 0.0,
+     "hi_pct": 0.12,
+     "backtest_coverage": 0.76
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 37.0,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 36.99,
      "hi": 37.0,
-     "lo_pct": -0.01,
-     "hi_pct": 0.0,
+     "lo_pct": -0.04,
+     "hi_pct": 0.01,
      "backtest_coverage": 0.97
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 36.94,
-     "hi": 37.02,
-     "lo_pct": -0.16,
-     "hi_pct": 0.05,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 36.98,
+     "hi": 37.23,
+     "lo_pct": -0.06,
+     "hi_pct": 0.61,
      "backtest_coverage": 0.98
     }
    ]
@@ -2125,38 +2125,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 26.53,
-     "hi": 29.51,
-     "lo_pct": -3.51,
-     "hi_pct": 7.31,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 27.21,
+     "hi": 30.29,
+     "lo_pct": -1.06,
+     "hi_pct": 10.14,
      "backtest_coverage": 0.74
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 25.42,
-     "hi": 30.55,
-     "lo_pct": -7.56,
-     "hi_pct": 11.11,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 25.98,
+     "hi": 31.1,
+     "lo_pct": -5.52,
+     "hi_pct": 13.09,
      "backtest_coverage": 0.73
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 21.16,
-     "hi": 31.88,
-     "lo_pct": -23.04,
-     "hi_pct": 15.93,
-     "backtest_coverage": 0.72
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 22.77,
+     "hi": 31.31,
+     "lo_pct": -17.19,
+     "hi_pct": 13.87,
+     "backtest_coverage": 0.73
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 17.26,
-     "hi": 31.53,
-     "lo_pct": -37.24,
-     "hi_pct": 14.65,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 22.09,
+     "hi": 32.32,
+     "lo_pct": -19.66,
+     "hi_pct": 17.53,
      "backtest_coverage": 0.73
     }
    ]
@@ -2171,39 +2171,39 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 50.83,
-     "hi": 52.56,
-     "lo_pct": -1.3,
-     "hi_pct": 2.06,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 50.64,
+     "hi": 52.86,
+     "lo_pct": -1.67,
+     "hi_pct": 2.64,
      "backtest_coverage": 0.81
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 50.63,
-     "hi": 53.27,
-     "lo_pct": -1.69,
-     "hi_pct": 3.43,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 50.75,
+     "hi": 53.68,
+     "lo_pct": -1.46,
+     "hi_pct": 4.23,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 50.79,
-     "hi": 52.74,
-     "lo_pct": -1.38,
-     "hi_pct": 2.4,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 50.77,
+     "hi": 52.79,
+     "lo_pct": -1.42,
+     "hi_pct": 2.5,
      "backtest_coverage": 0.79
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 50.96,
-     "hi": 53.19,
-     "lo_pct": -1.06,
-     "hi_pct": 3.27,
-     "backtest_coverage": 0.82
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 50.99,
+     "hi": 53.06,
+     "lo_pct": -0.98,
+     "hi_pct": 3.02,
+     "backtest_coverage": 0.81
     }
    ]
   },
@@ -2213,42 +2213,42 @@
    "name_bn": "চাল সরু (নাজির/মিনিকেট)",
    "unit": "kg",
    "category": "Rice",
-   "price_now": 82.5,
+   "price_now": 80.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 81.5,
-     "hi": 83.92,
-     "lo_pct": -1.21,
-     "hi_pct": 1.73,
-     "backtest_coverage": 0.85
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 79.14,
+     "hi": 80.97,
+     "lo_pct": -1.07,
+     "hi_pct": 1.22,
+     "backtest_coverage": 0.84
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 81.21,
-     "hi": 84.17,
-     "lo_pct": -1.56,
-     "hi_pct": 2.02,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 79.04,
+     "hi": 81.57,
+     "lo_pct": -1.19,
+     "hi_pct": 1.96,
      "backtest_coverage": 0.85
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 81.17,
-     "hi": 84.84,
-     "lo_pct": -1.61,
-     "hi_pct": 2.83,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 78.79,
+     "hi": 82.45,
+     "lo_pct": -1.51,
+     "hi_pct": 3.07,
      "backtest_coverage": 0.88
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 81.14,
-     "hi": 84.92,
-     "lo_pct": -1.65,
-     "hi_pct": 2.93,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 79.03,
+     "hi": 82.24,
+     "lo_pct": -1.21,
+     "hi_pct": 2.8,
      "backtest_coverage": 0.88
     }
    ]
@@ -2259,42 +2259,42 @@
    "name_bn": "চাল (মাঝারী)পাইজাম/আটাশ",
    "unit": "kg",
    "category": "Rice",
-   "price_now": 58.5,
+   "price_now": 56.5,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 57.86,
-     "hi": 59.3,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 55.88,
+     "hi": 57.64,
      "lo_pct": -1.09,
-     "hi_pct": 1.36,
+     "hi_pct": 2.02,
      "backtest_coverage": 0.79
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 57.64,
-     "hi": 59.86,
-     "lo_pct": -1.47,
-     "hi_pct": 2.32,
-     "backtest_coverage": 0.77
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 55.86,
+     "hi": 58.78,
+     "lo_pct": -1.13,
+     "hi_pct": 4.04,
+     "backtest_coverage": 0.76
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 57.75,
-     "hi": 60.19,
-     "lo_pct": -1.28,
-     "hi_pct": 2.89,
-     "backtest_coverage": 0.78
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 55.53,
+     "hi": 59.09,
+     "lo_pct": -1.73,
+     "hi_pct": 4.59,
+     "backtest_coverage": 0.77
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 57.62,
-     "hi": 60.56,
-     "lo_pct": -1.5,
-     "hi_pct": 3.53,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 55.71,
+     "hi": 58.86,
+     "lo_pct": -1.4,
+     "hi_pct": 4.18,
      "backtest_coverage": 0.76
     }
    ]
@@ -2309,7 +2309,7 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 1117.5,
      "hi": 1117.68,
      "lo_pct": 0.0,
@@ -2318,29 +2318,29 @@
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 1117.48,
-     "hi": 1120.02,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 1117.5,
+     "hi": 1122.17,
      "lo_pct": 0.0,
-     "hi_pct": 0.23,
-     "backtest_coverage": 0.81
+     "hi_pct": 0.42,
+     "backtest_coverage": 0.8
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 1117.47,
-     "hi": 1132.0,
-     "lo_pct": 0.0,
-     "hi_pct": 1.3,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 1117.39,
+     "hi": 1124.97,
+     "lo_pct": -0.01,
+     "hi_pct": 0.67,
      "backtest_coverage": 0.91
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 1116.72,
-     "hi": 1133.5,
-     "lo_pct": -0.07,
-     "hi_pct": 1.43,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 1116.83,
+     "hi": 1132.84,
+     "lo_pct": -0.06,
+     "hi_pct": 1.37,
      "backtest_coverage": 0.84
     }
    ]
@@ -2355,39 +2355,39 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 86820.35,
-     "hi": 87705.39,
-     "lo_pct": -0.21,
-     "hi_pct": 0.81,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 86672.64,
+     "hi": 87266.94,
+     "lo_pct": -0.38,
+     "hi_pct": 0.31,
      "backtest_coverage": 0.84
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 85909.61,
-     "hi": 89012.14,
-     "lo_pct": -1.25,
-     "hi_pct": 2.31,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 85173.0,
+     "hi": 88392.89,
+     "lo_pct": -2.1,
+     "hi_pct": 1.6,
      "backtest_coverage": 0.84
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 84493.29,
-     "hi": 89767.21,
-     "lo_pct": -2.88,
-     "hi_pct": 3.18,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 84584.93,
+     "hi": 89146.74,
+     "lo_pct": -2.78,
+     "hi_pct": 2.47,
      "backtest_coverage": 0.82
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 83546.19,
-     "hi": 90874.74,
-     "lo_pct": -3.97,
-     "hi_pct": 4.45,
-     "backtest_coverage": 0.78
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 82848.39,
+     "hi": 91465.34,
+     "lo_pct": -4.77,
+     "hi_pct": 5.13,
+     "backtest_coverage": 0.79
     }
    ]
   },
@@ -2401,38 +2401,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 90704.59,
-     "hi": 91780.51,
-     "lo_pct": -0.6,
-     "hi_pct": 0.58,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 90923.6,
+     "hi": 91369.41,
+     "lo_pct": -0.36,
+     "hi_pct": 0.13,
      "backtest_coverage": 0.83
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 90250.06,
-     "hi": 92414.95,
-     "lo_pct": -1.1,
-     "hi_pct": 1.28,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 89951.15,
+     "hi": 93063.17,
+     "lo_pct": -1.42,
+     "hi_pct": 1.99,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 89756.43,
-     "hi": 94266.0,
-     "lo_pct": -1.64,
-     "hi_pct": 3.31,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 89429.4,
+     "hi": 93913.97,
+     "lo_pct": -2.0,
+     "hi_pct": 2.92,
      "backtest_coverage": 0.8
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 89263.9,
-     "hi": 93856.18,
-     "lo_pct": -2.18,
-     "hi_pct": 2.86,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 89013.36,
+     "hi": 94108.34,
+     "lo_pct": -2.45,
+     "hi_pct": 3.13,
      "backtest_coverage": 0.83
     }
    ]
@@ -2447,7 +2447,7 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 375.0,
      "hi": 375.0,
      "lo_pct": 0.0,
@@ -2456,29 +2456,29 @@
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 374.8,
-     "hi": 375.78,
-     "lo_pct": -0.05,
-     "hi_pct": 0.21,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 374.67,
+     "hi": 376.0,
+     "lo_pct": -0.09,
+     "hi_pct": 0.27,
      "backtest_coverage": 0.8
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 374.45,
-     "hi": 379.35,
-     "lo_pct": -0.15,
-     "hi_pct": 1.16,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 374.66,
+     "hi": 381.11,
+     "lo_pct": -0.09,
+     "hi_pct": 1.63,
      "backtest_coverage": 0.82
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 373.41,
-     "hi": 384.2,
-     "lo_pct": -0.42,
-     "hi_pct": 2.45,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 374.51,
+     "hi": 382.58,
+     "lo_pct": -0.13,
+     "hi_pct": 2.02,
      "backtest_coverage": 0.77
     }
    ]
@@ -2493,7 +2493,7 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 41.0,
      "hi": 41.0,
      "lo_pct": 0.0,
@@ -2502,29 +2502,29 @@
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
+     "target_date": "2026-12-24T00:00:00.000",
      "lo": 41.0,
-     "hi": 41.02,
-     "lo_pct": 0.0,
-     "hi_pct": 0.04,
-     "backtest_coverage": 0.8
+     "hi": 41.13,
+     "lo_pct": -0.01,
+     "hi_pct": 0.31,
+     "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
+     "target_date": "2026-12-31T00:00:00.000",
      "lo": 41.0,
-     "hi": 41.15,
-     "lo_pct": 0.0,
-     "hi_pct": 0.36,
+     "hi": 41.09,
+     "lo_pct": -0.01,
+     "hi_pct": 0.23,
      "backtest_coverage": 0.93
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 40.75,
-     "hi": 41.11,
-     "lo_pct": -0.61,
-     "hi_pct": 0.26,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 40.96,
+     "hi": 41.08,
+     "lo_pct": -0.09,
+     "hi_pct": 0.2,
      "backtest_coverage": 0.92
     }
    ]
@@ -2535,42 +2535,42 @@
    "name_bn": "সয়াবিন তেল (বোতল)",
    "unit": "1 L bottle",
    "category": "Edible oil",
-   "price_now": 204.0,
+   "price_now": 207.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 204.0,
-     "hi": 204.37,
-     "lo_pct": 0.0,
-     "hi_pct": 0.18,
-     "backtest_coverage": 0.82
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 206.16,
+     "hi": 209.29,
+     "lo_pct": -0.41,
+     "hi_pct": 1.1,
+     "backtest_coverage": 0.81
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 203.6,
-     "hi": 206.12,
-     "lo_pct": -0.19,
-     "hi_pct": 1.04,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 205.72,
+     "hi": 209.73,
+     "lo_pct": -0.62,
+     "hi_pct": 1.32,
      "backtest_coverage": 0.85
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 202.78,
-     "hi": 206.24,
-     "lo_pct": -0.6,
-     "hi_pct": 1.1,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 206.09,
+     "hi": 210.3,
+     "lo_pct": -0.44,
+     "hi_pct": 1.59,
      "backtest_coverage": 0.88
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 203.32,
-     "hi": 207.53,
-     "lo_pct": -0.33,
-     "hi_pct": 1.73,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 205.82,
+     "hi": 211.13,
+     "lo_pct": -0.57,
+     "hi_pct": 1.99,
      "backtest_coverage": 0.86
     }
    ]
@@ -2581,43 +2581,43 @@
    "name_bn": "সয়াবিন তেল (বোতল)",
    "unit": "2 L bottle",
    "category": "Edible oil",
-   "price_now": 410.0,
+   "price_now": 414.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 409.96,
-     "hi": 411.03,
-     "lo_pct": -0.01,
-     "hi_pct": 0.25,
-     "backtest_coverage": 0.86
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 412.76,
+     "hi": 417.87,
+     "lo_pct": -0.3,
+     "hi_pct": 0.94,
+     "backtest_coverage": 0.85
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 409.45,
-     "hi": 415.22,
-     "lo_pct": -0.13,
-     "hi_pct": 1.27,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 413.84,
+     "hi": 418.53,
+     "lo_pct": -0.04,
+     "hi_pct": 1.09,
      "backtest_coverage": 0.76
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 409.95,
-     "hi": 416.69,
-     "lo_pct": -0.01,
-     "hi_pct": 1.63,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 412.8,
+     "hi": 420.25,
+     "lo_pct": -0.29,
+     "hi_pct": 1.51,
      "backtest_coverage": 0.82
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 409.93,
-     "hi": 418.88,
-     "lo_pct": -0.02,
-     "hi_pct": 2.17,
-     "backtest_coverage": 0.85
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 413.74,
+     "hi": 422.54,
+     "lo_pct": -0.06,
+     "hi_pct": 2.06,
+     "backtest_coverage": 0.86
     }
    ]
   },
@@ -2627,42 +2627,42 @@
    "name_bn": "সয়াবিন তেল (বোতল)",
    "unit": "5 L bottle",
    "category": "Edible oil",
-   "price_now": 1000.0,
+   "price_now": 1015.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 999.68,
-     "hi": 1003.6,
-     "lo_pct": -0.03,
-     "hi_pct": 0.36,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 1011.46,
+     "hi": 1025.13,
+     "lo_pct": -0.35,
+     "hi_pct": 1.0,
      "backtest_coverage": 0.81
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 989.49,
-     "hi": 1014.55,
-     "lo_pct": -1.05,
-     "hi_pct": 1.46,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 1011.27,
+     "hi": 1030.25,
+     "lo_pct": -0.37,
+     "hi_pct": 1.5,
      "backtest_coverage": 0.79
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 997.57,
-     "hi": 1012.81,
-     "lo_pct": -0.24,
-     "hi_pct": 1.28,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 1012.11,
+     "hi": 1034.42,
+     "lo_pct": -0.29,
+     "hi_pct": 1.91,
      "backtest_coverage": 0.79
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 998.65,
-     "hi": 1019.8,
-     "lo_pct": -0.13,
-     "hi_pct": 1.98,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 1008.37,
+     "hi": 1044.05,
+     "lo_pct": -0.65,
+     "hi_pct": 2.86,
      "backtest_coverage": 0.83
     }
    ]
@@ -2677,38 +2677,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 191.69,
-     "hi": 194.4,
-     "lo_pct": -0.68,
-     "hi_pct": 0.72,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 191.9,
+     "hi": 194.73,
+     "lo_pct": -0.57,
+     "hi_pct": 0.9,
      "backtest_coverage": 0.81
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 191.14,
-     "hi": 196.2,
-     "lo_pct": -0.96,
-     "hi_pct": 1.66,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 191.53,
+     "hi": 196.59,
+     "lo_pct": -0.76,
+     "hi_pct": 1.86,
      "backtest_coverage": 0.81
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 191.58,
-     "hi": 196.51,
-     "lo_pct": -0.73,
-     "hi_pct": 1.82,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 191.34,
+     "hi": 197.51,
+     "lo_pct": -0.86,
+     "hi_pct": 2.34,
      "backtest_coverage": 0.8
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 191.61,
-     "hi": 196.83,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 191.6,
+     "hi": 197.81,
      "lo_pct": -0.72,
-     "hi_pct": 1.99,
+     "hi_pct": 2.49,
      "backtest_coverage": 0.79
     }
    ]
@@ -2719,43 +2719,43 @@
    "name_bn": "চিনি",
    "unit": "kg",
    "category": "Other groceries",
-   "price_now": 110.0,
+   "price_now": 109.0,
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 108.73,
-     "hi": 111.99,
-     "lo_pct": -1.15,
-     "hi_pct": 1.81,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 107.64,
+     "hi": 110.6,
+     "lo_pct": -1.24,
+     "hi_pct": 1.47,
      "backtest_coverage": 0.77
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 107.71,
-     "hi": 112.72,
-     "lo_pct": -2.09,
-     "hi_pct": 2.47,
-     "backtest_coverage": 0.75
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 105.94,
+     "hi": 111.96,
+     "lo_pct": -2.81,
+     "hi_pct": 2.72,
+     "backtest_coverage": 0.74
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 107.54,
-     "hi": 113.72,
-     "lo_pct": -2.24,
-     "hi_pct": 3.38,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 105.65,
+     "hi": 113.02,
+     "lo_pct": -3.07,
+     "hi_pct": 3.68,
      "backtest_coverage": 0.71
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 107.95,
-     "hi": 114.68,
-     "lo_pct": -1.86,
-     "hi_pct": 4.26,
-     "backtest_coverage": 0.73
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 107.11,
+     "hi": 112.78,
+     "lo_pct": -1.74,
+     "hi_pct": 3.47,
+     "backtest_coverage": 0.72
     }
    ]
   },
@@ -2769,39 +2769,39 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
+     "target_date": "2026-12-17T00:00:00.000",
      "lo": 325.0,
-     "hi": 329.6,
+     "hi": 328.05,
      "lo_pct": 0.0,
-     "hi_pct": 1.41,
-     "backtest_coverage": 0.82
+     "hi_pct": 0.94,
+     "backtest_coverage": 0.81
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 324.95,
-     "hi": 329.65,
-     "lo_pct": -0.01,
-     "hi_pct": 1.43,
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 324.98,
+     "hi": 328.78,
+     "lo_pct": 0.0,
+     "hi_pct": 1.16,
      "backtest_coverage": 0.84
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 320.41,
-     "hi": 329.78,
-     "lo_pct": -1.41,
-     "hi_pct": 1.47,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 319.84,
+     "hi": 331.47,
+     "lo_pct": -1.59,
+     "hi_pct": 1.99,
      "backtest_coverage": 0.79
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 320.92,
-     "hi": 330.25,
-     "lo_pct": -1.25,
-     "hi_pct": 1.62,
-     "backtest_coverage": 0.79
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 320.15,
+     "hi": 330.15,
+     "lo_pct": -1.49,
+     "hi_pct": 1.58,
+     "backtest_coverage": 0.8
     }
    ]
   },
@@ -2815,38 +2815,38 @@
    "horizons": [
     {
      "h": 1,
-     "target_date": "2026-12-10T00:00:00.000",
-     "lo": 334.93,
-     "hi": 335.9,
-     "lo_pct": -0.02,
-     "hi_pct": 0.27,
+     "target_date": "2026-12-17T00:00:00.000",
+     "lo": 329.43,
+     "hi": 336.0,
+     "lo_pct": -1.66,
+     "hi_pct": 0.3,
      "backtest_coverage": 0.85
     },
     {
      "h": 2,
-     "target_date": "2026-12-17T00:00:00.000",
-     "lo": 334.31,
-     "hi": 336.38,
-     "lo_pct": -0.21,
-     "hi_pct": 0.41,
-     "backtest_coverage": 0.82
+     "target_date": "2026-12-24T00:00:00.000",
+     "lo": 333.25,
+     "hi": 335.19,
+     "lo_pct": -0.52,
+     "hi_pct": 0.06,
+     "backtest_coverage": 0.83
     },
     {
      "h": 3,
-     "target_date": "2026-12-24T00:00:00.000",
-     "lo": 333.99,
-     "hi": 336.88,
-     "lo_pct": -0.3,
-     "hi_pct": 0.56,
+     "target_date": "2026-12-31T00:00:00.000",
+     "lo": 333.1,
+     "hi": 337.12,
+     "lo_pct": -0.57,
+     "hi_pct": 0.63,
      "backtest_coverage": 0.8
     },
     {
      "h": 4,
-     "target_date": "2026-12-31T00:00:00.000",
-     "lo": 329.34,
-     "hi": 340.04,
-     "lo_pct": -1.69,
-     "hi_pct": 1.51,
+     "target_date": "2027-01-07T00:00:00.000",
+     "lo": 331.17,
+     "hi": 337.68,
+     "lo_pct": -1.14,
+     "hi_pct": 0.8,
      "backtest_coverage": 0.82
     }
    ]

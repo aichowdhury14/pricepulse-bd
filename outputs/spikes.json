@@ -397,18 +397,6 @@
    "price_peak": 350.0
   },
   {
-   "commodity_id": "dates",
-   "name_en": "Dates (khejur), regular",
-   "start": "2022-04-02T00:00:00.000",
-   "end": "2022-04-06T00:00:00.000",
-   "peak_date": "2022-04-02T00:00:00.000",
-   "days_flagged": 5,
-   "change_14d_pct": 20.0,
-   "z_peak": 9.12,
-   "price_before": 250.0,
-   "price_peak": 300.0
-  },
-  {
    "commodity_id": "hilsa",
    "name_en": "Hilsa (ilish)",
    "start": "2022-04-02T00:00:00.000",
@@ -419,6 +407,18 @@
    "z_peak": 14.38,
    "price_before": 900.0,
    "price_peak": 1200.0
+  },
+  {
+   "commodity_id": "dates",
+   "name_en": "Dates (khejur), regular",
+   "start": "2022-04-02T00:00:00.000",
+   "end": "2022-04-06T00:00:00.000",
+   "peak_date": "2022-04-02T00:00:00.000",
+   "days_flagged": 5,
+   "change_14d_pct": 20.0,
+   "z_peak": 9.12,
+   "price_before": 250.0,
+   "price_peak": 300.0
   },
   {
    "commodity_id": "mung",
@@ -457,18 +457,6 @@
    "price_peak": 275.0
   },
   {
-   "commodity_id": "palm_loose",
-   "name_en": "Palm oil, loose",
-   "start": "2022-04-26T00:00:00.000",
-   "end": "2022-05-08T00:00:00.000",
-   "peak_date": "2022-05-01T00:00:00.000",
-   "days_flagged": 13,
-   "change_14d_pct": 19.64,
-   "z_peak": 6.46,
-   "price_before": 142.5,
-   "price_peak": 177.0
-  },
-  {
    "commodity_id": "palm_super_loose",
    "name_en": "Super palm oil, loose",
    "start": "2022-04-26T00:00:00.000",
@@ -479,6 +467,18 @@
    "z_peak": 5.99,
    "price_before": 146.5,
    "price_peak": 185.5
+  },
+  {
+   "commodity_id": "palm_loose",
+   "name_en": "Palm oil, loose",
+   "start": "2022-04-26T00:00:00.000",
+   "end": "2022-05-08T00:00:00.000",
+   "peak_date": "2022-05-01T00:00:00.000",
+   "days_flagged": 13,
+   "change_14d_pct": 19.64,
+   "z_peak": 6.46,
+   "price_before": 142.5,
+   "price_peak": 177.0
   },
   {
    "commodity_id": "soybean_loose",
@@ -637,18 +637,6 @@
    "price_peak": 275.0
   },
   {
-   "commodity_id": "milk_fresh",
-   "name_en": "Milk powder, Fresh",
-   "start": "2022-06-07T00:00:00.000",
-   "end": "2022-06-08T00:00:00.000",
-   "peak_date": "2022-06-07T00:00:00.000",
-   "days_flagged": 2,
-   "change_14d_pct": 13.6,
-   "z_peak": 6.38,
-   "price_before": 625.0,
-   "price_peak": 710.0
-  },
-  {
    "commodity_id": "milk_diploma",
    "name_en": "Milk powder, Diploma",
    "start": "2022-06-07T00:00:00.000",
@@ -659,6 +647,18 @@
    "z_peak": 5.05,
    "price_before": 705.0,
    "price_peak": 780.0
+  },
+  {
+   "commodity_id": "milk_fresh",
+   "name_en": "Milk powder, Fresh",
+   "start": "2022-06-07T00:00:00.000",
+   "end": "2022-06-08T00:00:00.000",
+   "peak_date": "2022-06-07T00:00:00.000",
+   "days_flagged": 2,
+   "change_14d_pct": 13.6,
+   "z_peak": 6.38,
+   "price_before": 625.0,
+   "price_peak": 710.0
   },
   {
    "commodity_id": "bay_leaf",
@@ -757,18 +757,6 @@
    "price_peak": 57.5
   },
   {
-   "commodity_id": "palm_loose",
-   "name_en": "Palm oil, loose",
-   "start": "2022-08-20T00:00:00.000",
-   "end": "2022-08-25T00:00:00.000",
-   "peak_date": "2022-08-20T00:00:00.000",
-   "days_flagged": 6,
-   "change_14d_pct": 16.33,
-   "z_peak": 3.84,
-   "price_before": 122.5,
-   "price_peak": 142.5
-  },
-  {
    "commodity_id": "maida_loose",
    "name_en": "Maida, loose",
    "start": "2022-08-20T00:00:00.000",
@@ -791,6 +779,18 @@
    "z_peak": 7.12,
    "price_before": 49.0,
    "price_peak": 56.5
+  },
+  {
+   "commodity_id": "palm_loose",
+   "name_en": "Palm oil, loose",
+   "start": "2022-08-20T00:00:00.000",
+   "end": "2022-08-25T00:00:00.000",
+   "peak_date": "2022-08-20T00:00:00.000",
+   "days_flagged": 6,
+   "change_14d_pct": 16.33,
+   "z_peak": 3.84,
+   "price_before": 122.5,
+   "price_peak": 142.5
   },
   {
    "commodity_id": "clove",
@@ -877,18 +877,6 @@
    "price_peak": 72.5
   },
   {
-   "commodity_id": "milk_fresh",
-   "name_en": "Milk powder, Fresh",
-   "start": "2022-10-20T00:00:00.000",
-   "end": "2022-11-02T00:00:00.000",
-   "peak_date": "2022-10-20T00:00:00.000",
-   "days_flagged": 14,
-   "change_14d_pct": 14.29,
-   "z_peak": 6.68,
-   "price_before": 700.0,
-   "price_peak": 805.0
-  },
-  {
    "commodity_id": "dates",
    "name_en": "Dates (khejur), regular",
    "start": "2022-10-20T00:00:00.000",
@@ -899,6 +887,18 @@
    "z_peak": 12.06,
    "price_before": 275.0,
    "price_peak": 350.0
+  },
+  {
+   "commodity_id": "milk_fresh",
+   "name_en": "Milk powder, Fresh",
+   "start": "2022-10-20T00:00:00.000",
+   "end": "2022-11-02T00:00:00.000",
+   "peak_date": "2022-10-20T00:00:00.000",
+   "days_flagged": 14,
+   "change_14d_pct": 14.29,
+   "z_peak": 6.68,
+   "price_before": 700.0,
+   "price_peak": 805.0
   },
   {
    "commodity_id": "sugar",
@@ -937,18 +937,6 @@
    "price_peak": 72.5
   },
   {
-   "commodity_id": "coriander",
-   "name_en": "Coriander seed",
-   "start": "2022-11-07T00:00:00.000",
-   "end": "2022-11-19T00:00:00.000",
-   "peak_date": "2022-11-07T00:00:00.000",
-   "days_flagged": 9,
-   "change_14d_pct": 13.73,
-   "z_peak": 6.43,
-   "price_before": 127.5,
-   "price_peak": 145.0
-  },
-  {
    "commodity_id": "cinnamon",
    "name_en": "Cinnamon",
    "start": "2022-11-07T00:00:00.000",
@@ -959,6 +947,18 @@
    "z_peak": 4.99,
    "price_before": 415.0,
    "price_peak": 490.0
+  },
+  {
+   "commodity_id": "coriander",
+   "name_en": "Coriander seed",
+   "start": "2022-11-07T00:00:00.000",
+   "end": "2022-11-19T00:00:00.000",
+   "peak_date": "2022-11-07T00:00:00.000",
+   "days_flagged": 9,
+   "change_14d_pct": 13.73,
+   "z_peak": 6.43,
+   "price_before": 127.5,
+   "price_peak": 145.0
   },
   {
    "commodity_id": "ginger_imported",
@@ -1249,18 +1249,6 @@
    "price_peak": 260.0
   },
   {
-   "commodity_id": "paper",
-   "name_en": "Writing paper, white",
-   "start": "2023-04-26T00:00:00.000",
-   "end": "2023-05-09T00:00:00.000",
-   "peak_date": "2023-04-26T00:00:00.000",
-   "days_flagged": 14,
-   "change_14d_pct": 18.18,
-   "z_peak": 8.35,
-   "price_before": 27.5,
-   "price_peak": 32.5
-  },
-  {
    "commodity_id": "garlic_local",
    "name_en": "Garlic, local",
    "start": "2023-04-26T00:00:00.000",
@@ -1271,6 +1259,18 @@
    "z_peak": 3.58,
    "price_before": 85.0,
    "price_peak": 155.0
+  },
+  {
+   "commodity_id": "paper",
+   "name_en": "Writing paper, white",
+   "start": "2023-04-26T00:00:00.000",
+   "end": "2023-05-09T00:00:00.000",
+   "peak_date": "2023-04-26T00:00:00.000",
+   "days_flagged": 14,
+   "change_14d_pct": 18.18,
+   "z_peak": 8.35,
+   "price_before": 27.5,
+   "price_peak": 32.5
   },
   {
    "commodity_id": "sugar",
@@ -1285,18 +1285,6 @@
    "price_peak": 135.0
   },
   {
-   "commodity_id": "cumin",
-   "name_en": "Cumin",
-   "start": "2023-05-07T00:00:00.000",
-   "end": "2023-05-20T00:00:00.000",
-   "peak_date": "2023-05-16T00:00:00.000",
-   "days_flagged": 11,
-   "change_14d_pct": 22.96,
-   "z_peak": 5.86,
-   "price_before": 650.0,
-   "price_peak": 830.0
-  },
-  {
    "commodity_id": "onion_local",
    "name_en": "Onion, local",
    "start": "2023-05-07T00:00:00.000",
@@ -1307,6 +1295,18 @@
    "z_peak": 3.93,
    "price_before": 35.0,
    "price_peak": 77.5
+  },
+  {
+   "commodity_id": "cumin",
+   "name_en": "Cumin",
+   "start": "2023-05-07T00:00:00.000",
+   "end": "2023-05-20T00:00:00.000",
+   "peak_date": "2023-05-16T00:00:00.000",
+   "days_flagged": 11,
+   "change_14d_pct": 22.96,
+   "z_peak": 5.86,
+   "price_before": 650.0,
+   "price_peak": 830.0
   },
   {
    "commodity_id": "chicken_local",
@@ -1429,18 +1429,6 @@
    "price_peak": 225.0
   },
   {
-   "commodity_id": "turmeric_local",
-   "name_en": "Turmeric, local",
-   "start": "2023-08-14T00:00:00.000",
-   "end": "2023-08-27T00:00:00.000",
-   "peak_date": "2023-08-14T00:00:00.000",
-   "days_flagged": 14,
-   "change_14d_pct": 16.36,
-   "z_peak": 7.58,
-   "price_before": 275.0,
-   "price_peak": 350.0
-  },
-  {
    "commodity_id": "rui",
    "name_en": "Rui fish",
    "start": "2023-08-14T00:00:00.000",
@@ -1451,6 +1439,18 @@
    "z_peak": 11.16,
    "price_before": 400.0,
    "price_peak": 500.0
+  },
+  {
+   "commodity_id": "turmeric_local",
+   "name_en": "Turmeric, local",
+   "start": "2023-08-14T00:00:00.000",
+   "end": "2023-08-27T00:00:00.000",
+   "peak_date": "2023-08-14T00:00:00.000",
+   "days_flagged": 14,
+   "change_14d_pct": 16.36,
+   "z_peak": 7.58,
+   "price_before": 275.0,
+   "price_peak": 350.0
   },
   {
    "commodity_id": "onion_imported",
@@ -1717,18 +1717,6 @@
    "price_peak": 340.0
   },
   {
-   "commodity_id": "turmeric_imported",
-   "name_en": "Turmeric, imported",
-   "start": "2024-04-08T00:00:00.000",
-   "end": "2024-04-21T00:00:00.000",
-   "peak_date": "2024-04-08T00:00:00.000",
-   "days_flagged": 14,
-   "change_14d_pct": 14.81,
-   "z_peak": 6.91,
-   "price_before": 270.0,
-   "price_peak": 315.0
-  },
-  {
    "commodity_id": "ginger_local",
    "name_en": "Ginger, local",
    "start": "2024-04-08T00:00:00.000",
@@ -1753,6 +1741,18 @@
    "price_peak": 1150.0
   },
   {
+   "commodity_id": "turmeric_imported",
+   "name_en": "Turmeric, imported",
+   "start": "2024-04-08T00:00:00.000",
+   "end": "2024-04-21T00:00:00.000",
+   "peak_date": "2024-04-08T00:00:00.000",
+   "days_flagged": 14,
+   "change_14d_pct": 14.81,
+   "z_peak": 6.91,
+   "price_before": 270.0,
+   "price_peak": 315.0
+  },
+  {
    "commodity_id": "chili_dry_local",
    "name_en": "Dry chilli, local",
    "start": "2024-04-13T00:00:00.000",
@@ -1765,18 +1765,6 @@
    "price_peak": 415.0
   },
   {
-   "commodity_id": "turmeric_local",
-   "name_en": "Turmeric, local",
-   "start": "2024-05-02T00:00:00.000",
-   "end": "2024-05-11T00:00:00.000",
-   "peak_date": "2024-05-09T00:00:00.000",
-   "days_flagged": 10,
-   "change_14d_pct": 15.0,
-   "z_peak": 6.99,
-   "price_before": 340.0,
-   "price_peak": 385.0
-  },
-  {
    "commodity_id": "cardamom",
    "name_en": "Cardamom (small)",
    "start": "2024-05-02T00:00:00.000",
@@ -1787,6 +1775,18 @@
    "z_peak": 3.5,
    "price_before": 3000.0,
    "price_peak": 3600.0
+  },
+  {
+   "commodity_id": "turmeric_local",
+   "name_en": "Turmeric, local",
+   "start": "2024-05-02T00:00:00.000",
+   "end": "2024-05-11T00:00:00.000",
+   "peak_date": "2024-05-09T00:00:00.000",
+   "days_flagged": 10,
+   "change_14d_pct": 15.0,
+   "z_peak": 6.99,
+   "price_before": 340.0,
+   "price_peak": 385.0
   },
   {
    "commodity_id": "turmeric_imported",
@@ -1921,18 +1921,6 @@
    "price_peak": 1500.0
   },
   {
-   "commodity_id": "garlic_imported",
-   "name_en": "Garlic, imported",
-   "start": "2024-11-10T00:00:00.000",
-   "end": "2024-11-10T00:00:00.000",
-   "peak_date": "2024-11-10T00:00:00.000",
-   "days_flagged": 1,
-   "change_14d_pct": 16.28,
-   "z_peak": 4.22,
-   "price_before": 215.0,
-   "price_peak": 250.0
-  },
-  {
    "commodity_id": "coriander",
    "name_en": "Coriander seed",
    "start": "2024-11-10T00:00:00.000",
@@ -1943,6 +1931,18 @@
    "z_peak": 5.48,
    "price_before": 230.0,
    "price_peak": 275.0
+  },
+  {
+   "commodity_id": "garlic_imported",
+   "name_en": "Garlic, imported",
+   "start": "2024-11-10T00:00:00.000",
+   "end": "2024-11-10T00:00:00.000",
+   "peak_date": "2024-11-10T00:00:00.000",
+   "days_flagged": 1,
+   "change_14d_pct": 16.28,
+   "z_peak": 4.22,
+   "price_before": 215.0,
+   "price_peak": 250.0
   },
   {
    "commodity_id": "rui",
@@ -2401,18 +2401,6 @@
    "price_peak": 220.0
   },
   {
-   "commodity_id": "chili_dry_imported",
-   "name_en": "Dry chilli, imported",
-   "start": "2026-03-24T00:00:00.000",
-   "end": "2026-04-12T00:00:00.000",
-   "peak_date": "2026-03-24T00:00:00.000",
-   "days_flagged": 14,
-   "change_14d_pct": 40.3,
-   "z_peak": 16.93,
-   "price_before": 335.0,
-   "price_peak": 470.0
-  },
-  {
    "commodity_id": "chili_dry_local",
    "name_en": "Dry chilli, local",
    "start": "2026-03-24T00:00:00.000",
@@ -2423,6 +2411,18 @@
    "z_peak": 14.84,
    "price_before": 275.0,
    "price_peak": 370.0
+  },
+  {
+   "commodity_id": "chili_dry_imported",
+   "name_en": "Dry chilli, imported",
+   "start": "2026-03-24T00:00:00.000",
+   "end": "2026-04-12T00:00:00.000",
+   "peak_date": "2026-03-24T00:00:00.000",
+   "days_flagged": 14,
+   "change_14d_pct": 40.3,
+   "z_peak": 16.93,
+   "price_before": 335.0,
+   "price_peak": 470.0
   },
   {
    "commodity_id": "potato",
@@ -2485,18 +2485,6 @@
    "price_peak": 50.0
   },
   {
-   "commodity_id": "dates",
-   "name_en": "Dates (khejur), regular",
-   "start": "2026-05-21T00:00:00.000",
-   "end": "2026-06-03T00:00:00.000",
-   "peak_date": "2026-05-21T00:00:00.000",
-   "days_flagged": 14,
-   "change_14d_pct": 12.5,
-   "z_peak": 5.89,
-   "price_before": 400.0,
-   "price_peak": 450.0
-  },
-  {
    "commodity_id": "ginger_imported",
    "name_en": "Ginger, imported",
    "start": "2026-05-21T00:00:00.000",
@@ -2507,6 +2495,18 @@
    "z_peak": 5.49,
    "price_before": 160.0,
    "price_peak": 200.0
+  },
+  {
+   "commodity_id": "dates",
+   "name_en": "Dates (khejur), regular",
+   "start": "2026-05-21T00:00:00.000",
+   "end": "2026-06-03T00:00:00.000",
+   "peak_date": "2026-05-21T00:00:00.000",
+   "days_flagged": 14,
+   "change_14d_pct": 12.5,
+   "z_peak": 5.89,
+   "price_before": 400.0,
+   "price_peak": 450.0
   },
   {
    "commodity_id": "milk_dano",
@@ -2533,18 +2533,6 @@
    "price_peak": 195.0
   },
   {
-   "commodity_id": "green_chili",
-   "name_en": "Green chilli",
-   "start": "2026-07-23T00:00:00.000",
-   "end": "2026-08-04T00:00:00.000",
-   "peak_date": "2026-07-29T00:00:00.000",
-   "days_flagged": 13,
-   "change_14d_pct": 157.14,
-   "z_peak": 6.36,
-   "price_before": 110.0,
-   "price_peak": 360.0
-  },
-  {
    "commodity_id": "atta_loose",
    "name_en": "Atta, loose",
    "start": "2026-07-23T00:00:00.000",
@@ -2555,6 +2543,18 @@
    "z_peak": 5.56,
    "price_before": 42.5,
    "price_peak": 47.5
+  },
+  {
+   "commodity_id": "green_chili",
+   "name_en": "Green chilli",
+   "start": "2026-07-23T00:00:00.000",
+   "end": "2026-08-04T00:00:00.000",
+   "peak_date": "2026-07-29T00:00:00.000",
+   "days_flagged": 13,
+   "change_14d_pct": 157.14,
+   "z_peak": 6.36,
+   "price_before": 110.0,
+   "price_peak": 360.0
   },
   {
    "commodity_id": "cucumber",
@@ -2698,7 +2698,7 @@
    "change_14d_pct": 14.75,
    "z_peak": 6.88,
    "price_before": 1525.0,
-   "price_peak": 1750.0
+   "price_peak": 1800.0
   },
   {
    "commodity_id": "cinnamon",
@@ -2711,6 +2711,18 @@
    "z_peak": 6.39,
    "price_before": 540.0,
    "price_peak": 625.0
+  },
+  {
+   "commodity_id": "hilsa",
+   "name_en": "Hilsa (ilish)",
+   "start": "2026-12-10T00:00:00.000",
+   "end": "2026-12-10T00:00:00.000",
+   "peak_date": "2026-12-10T00:00:00.000",
+   "days_flagged": 1,
+   "change_14d_pct": 14.29,
+   "z_peak": 6.68,
+   "price_before": 1400.0,
+   "price_peak": 1600.0
   }
  ],
  "down": [

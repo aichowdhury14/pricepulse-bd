@@ -36,3 +36,4 @@ file,error,reason
 2025-03-06_bcf5e4da04ed.xlsx,ValueError('header row not found'),wrong_document_linked
 2025-03-07_4e8a1a1b3d3c.xlsx,ValueError('header row not found'),wrong_document_linked
 2025-03-08_4b1f3510967e.xlsx,ValueError('header row not found'),wrong_document_linked
+2026-12-09_69106d81-8bc.pdf,ValueError('scan: only 11/63 items verified'),unknown
