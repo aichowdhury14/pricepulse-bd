@@ -6,8 +6,8 @@
   "n_years": 7,
   "years": "2020,2021,2022,2023,2024,2025,2026",
   "runup_pct": 4.569,
-  "placebo_pct": -2.723,
-  "abnormal_pct": 7.496,
+  "placebo_pct": -2.725,
+  "abnormal_pct": 7.499,
   "years_above_placebo": 6,
   "p_value": 0.0,
   "q_value": 0.005
@@ -97,8 +97,8 @@
   "n_years": 7,
   "years": "2020,2021,2022,2023,2024,2025,2026",
   "runup_pct": -7.784,
-  "placebo_pct": 0.692,
-  "abnormal_pct": -8.418,
+  "placebo_pct": 0.694,
+  "abnormal_pct": -8.419,
   "years_above_placebo": 1,
   "p_value": 0.019,
   "q_value": 0.123
@@ -422,11 +422,11 @@
   "n_years": 7,
   "years": "2020,2021,2022,2023,2024,2025,2026",
   "runup_pct": 0.575,
-  "placebo_pct": -0.256,
-  "abnormal_pct": 0.833,
+  "placebo_pct": -0.257,
+  "abnormal_pct": 0.834,
   "years_above_placebo": 2,
-  "p_value": 0.286,
-  "q_value": 0.451
+  "p_value": 0.285,
+  "q_value": 0.449
  },
  {
   "festival": "Eid-ul-Adha",
@@ -526,10 +526,10 @@
   "n_years": 7,
   "years": "2020,2021,2022,2023,2024,2025,2026",
   "runup_pct": -0.19,
-  "placebo_pct": 0.623,
-  "abnormal_pct": -0.808,
+  "placebo_pct": 0.625,
+  "abnormal_pct": -0.81,
   "years_above_placebo": 3,
-  "p_value": 0.658,
+  "p_value": 0.657,
   "q_value": 0.834
  },
  {
@@ -565,10 +565,10 @@
   "n_years": 7,
   "years": "2020,2021,2022,2023,2024,2025,2026",
   "runup_pct": -0.552,
-  "placebo_pct": 0.006,
-  "abnormal_pct": -0.557,
+  "placebo_pct": 0.01,
+  "abnormal_pct": -0.562,
   "years_above_placebo": 3,
-  "p_value": 0.712,
+  "p_value": 0.709,
   "q_value": 0.836
  },
  {
@@ -682,8 +682,8 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": -17.724,
-  "placebo_pct": 0.692,
-  "abnormal_pct": -18.29,
+  "placebo_pct": 0.694,
+  "abnormal_pct": -18.291,
   "years_above_placebo": 1,
   "p_value": 0.0,
   "q_value": 0.005
@@ -708,8 +708,8 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": 3.231,
-  "placebo_pct": -2.723,
-  "abnormal_pct": 6.12,
+  "placebo_pct": -2.725,
+  "abnormal_pct": 6.123,
   "years_above_placebo": 5,
   "p_value": 0.0,
   "q_value": 0.008
@@ -773,8 +773,8 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": 2.469,
-  "placebo_pct": -0.256,
-  "abnormal_pct": 2.731,
+  "placebo_pct": -0.257,
+  "abnormal_pct": 2.733,
   "years_above_placebo": 3,
   "p_value": 0.01,
   "q_value": 0.066
@@ -1011,7 +1011,7 @@
   "abnormal_pct": 7.778,
   "years_above_placebo": 2,
   "p_value": 0.31,
-  "q_value": 0.591
+  "q_value": 0.593
  },
  {
   "festival": "Eid-ul-Fitr",
@@ -1020,11 +1020,11 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": 1.806,
-  "placebo_pct": 0.006,
-  "abnormal_pct": 1.8,
+  "placebo_pct": 0.01,
+  "abnormal_pct": 1.795,
   "years_above_placebo": 4,
-  "p_value": 0.313,
-  "q_value": 0.591
+  "p_value": 0.314,
+  "q_value": 0.593
  },
  {
   "festival": "Eid-ul-Fitr",
@@ -1228,10 +1228,10 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": 0.114,
-  "placebo_pct": 0.623,
-  "abnormal_pct": -0.506,
+  "placebo_pct": 0.625,
+  "abnormal_pct": -0.507,
   "years_above_placebo": 2,
-  "p_value": 0.813,
+  "p_value": 0.812,
   "q_value": 0.935
  },
  {
@@ -1255,9 +1255,9 @@
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": 1.859,
   "placebo_pct": 2.295,
-  "abnormal_pct": -0.427,
+  "abnormal_pct": -0.426,
   "years_above_placebo": 2,
-  "p_value": 0.848,
+  "p_value": 0.849,
   "q_value": 0.935
  },
  {
@@ -1345,8 +1345,8 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": -13.543,
-  "placebo_pct": 0.692,
-  "abnormal_pct": -14.138,
+  "placebo_pct": 0.694,
+  "abnormal_pct": -14.139,
   "years_above_placebo": 1,
   "p_value": 0.001,
   "q_value": 0.036
@@ -1358,8 +1358,8 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": 3.125,
-  "placebo_pct": -0.256,
-  "abnormal_pct": 3.389,
+  "placebo_pct": -0.257,
+  "abnormal_pct": 3.39,
   "years_above_placebo": 4,
   "p_value": 0.003,
   "q_value": 0.044
@@ -1410,8 +1410,8 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": 1.698,
-  "placebo_pct": -2.723,
-  "abnormal_pct": 4.545,
+  "placebo_pct": -2.725,
+  "abnormal_pct": 4.547,
   "years_above_placebo": 4,
   "p_value": 0.006,
   "q_value": 0.05
@@ -1553,8 +1553,8 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": -2.899,
-  "placebo_pct": 0.006,
-  "abnormal_pct": -2.905,
+  "placebo_pct": 0.01,
+  "abnormal_pct": -2.909,
   "years_above_placebo": 1,
   "p_value": 0.101,
   "q_value": 0.308
@@ -1570,7 +1570,7 @@
   "abnormal_pct": -1.935,
   "years_above_placebo": 1,
   "p_value": 0.137,
-  "q_value": 0.386
+  "q_value": 0.387
  },
  {
   "festival": "Ramadan",
@@ -1579,11 +1579,11 @@
   "n_years": 5,
   "years": "2022,2023,2024,2025,2026",
   "runup_pct": -2.63,
-  "placebo_pct": 0.623,
-  "abnormal_pct": -3.233,
+  "placebo_pct": 0.625,
+  "abnormal_pct": -3.234,
   "years_above_placebo": 1,
   "p_value": 0.141,
-  "q_value": 0.386
+  "q_value": 0.387
  },
  {
   "festival": "Ramadan",
