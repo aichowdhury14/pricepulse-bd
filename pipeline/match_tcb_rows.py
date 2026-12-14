@@ -18,7 +18,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-MIN_SHARE = 0.75  # fewer identified and verified items than this = treat the report as failed
+# fewer identified and verified items than this = treat the report as failed (0.75 let a
+# 10 Dec 2026 scan through with its whole second page, 11 items, missing)
+MIN_SHARE = 0.85
 
 
 def ok_pair(p) -> bool:

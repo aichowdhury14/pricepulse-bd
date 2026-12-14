@@ -25,6 +25,9 @@ TEMPLATES, CHARS = _T["templates"], _T["chars"]
 DPI = 300
 # x offsets of the first 12 vertical grid lines from the left border, in px at 300 dpi
 GRID_X = np.array([0, 306, 468, 638, 801, 958, 1105, 1268, 1420, 1582, 1750, 1906])
+# TCB nudges column widths between days (13 Dec 2026: up to 13 px); cells are cut at the
+# lines actually found, so this only has to tell real column lines from stray ones
+COL_TOLERANCE = 25
 PRICE_COL = {"today": 2, "week": 4, "month": 6, "year": 9}
 PCT_COL = {"month": 8, "year": 11}
 MAX_GLYPH_DIST = 8.5     # further than this from every template = unreadable
@@ -67,18 +70,26 @@ def page_grid(im: Image.Image, threshold: int, resized: bool = False):
     if len(vs) < 13 or len(hs) < 5:
         raise ValueError("table grid not found")
     scale = min(np.arange(0.80, 1.251, 0.005), key=lambda k: (_fit_columns(vs, k)[0], abs(k - 1)))
-    if not resized and abs(scale - 1) > 0.012 and _fit_columns(vs, scale)[0] <= 12:
+    if not resized and abs(scale - 1) > 0.012 and _fit_columns(vs, scale)[0] <= COL_TOLERANCE:
         # printed or scanned at another size: bring it to the size of the templates
         size = (round(im.width / scale), round(im.height / scale))
         return page_grid(im.resize(size, Image.BICUBIC), threshold, resized=True)
     err, cols = _fit_columns(vs, 1.0)
-    if err > 12:
+    if err > COL_TOLERANCE:
         raise ValueError("table columns moved")
-    rows = []
+    # the main table is the first run of 5+ rows of normal height: taller gaps before it
+    # are the scan's edge or a title (9 and 10 Dec 2026), the one after it is the merged
+    # footer row, and below that comes the smaller "price changes" table
+    runs, run = [], []
     for (_, top), (bottom, _) in zip(hs, hs[1:]):
-        if bottom - top > 70:  # merged footer row: end of the main table
-            break
-        rows.append((top, bottom))
+        if bottom - top > 70:
+            runs.append(run)
+            run = []
+        else:
+            run.append((top, bottom))
+    rows = next((r for r in runs + [run] if len(r) >= 5), [])
+    if not rows:
+        raise ValueError("table rows not found on a page")
     return ink, cols, rows
 
 
