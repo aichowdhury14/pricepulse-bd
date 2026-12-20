@@ -2716,13 +2716,13 @@
    "commodity_id": "hilsa",
    "name_en": "Hilsa (ilish)",
    "start": "2026-12-09T00:00:00.000",
-   "end": "2026-12-13T00:00:00.000",
-   "peak_date": "2026-12-09T00:00:00.000",
-   "days_flagged": 5,
-   "change_14d_pct": 14.29,
-   "z_peak": 6.68,
+   "end": "2026-12-20T00:00:00.000",
+   "peak_date": "2026-12-15T00:00:00.000",
+   "days_flagged": 12,
+   "change_14d_pct": 21.43,
+   "z_peak": 9.71,
    "price_before": 1400.0,
-   "price_peak": 1600.0
+   "price_peak": 1700.0
   }
  ],
  "down": [
