@@ -1,13 +1,13 @@
 {
-  "generated_from_reports": 1433,
+  "generated_from_reports": 1434,
   "commodities": 61,
   "date_range": [
     "2020-05-17",
-    "2026-12-21"
+    "2026-12-22"
   ],
-  "rows": 107406,
+  "rows": 107465,
   "rows_by_source": {
-    "report": 76755,
+    "report": 76814,
     "backfill_year": 18538,
     "backfill_week": 6563,
     "backfill_month": 5550
@@ -46,7 +46,7 @@
       "report": 298
     },
     "2026": {
-      "report": 325
+      "report": 326
     }
   },
   "self_consistency_vs_original_report": {
